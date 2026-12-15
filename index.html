@@ -84,6 +84,14 @@ h1{
   text-shadow:0 1px 8px rgba(27,23,48,.6);
 }
 .again:hover{opacity:1}
+.cyber{
+  display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+  color:#fff;text-decoration:none;font-size:14.5px;font-weight:500;
+  background:rgba(27,23,48,.35);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:9px 16px;
+  transition:background .14s ease;
+}
+.cyber:hover,.cyber:focus-visible{background:rgba(27,23,48,.55);outline:none}
 .buildstamp{
   text-align:center;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;
   color:rgba(255,255,255,.55);margin:20px 0 0;text-shadow:0 1px 6px rgba(27,23,48,.6);
@@ -102,6 +110,8 @@ h1{
 <p class="ask">First things first — who's this?</p>
 
 <div class="who" id="who"></div>
+
+<a class="cyber" href="https://claude.ai/artifact/1zgvBgwrNc9oiZ3GrPgN6C" target="_blank" rel="noopener">🛡️ Cyber hacks &amp; outages watch</a>
 
 <button class="again hide" id="again"></button>
 
