@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:48:32Z",
+ "updated": "2026-12-16T17:39:30Z",
  "incidents": [
   {
    "name": "Woolworths online shopping shut after second attack",
@@ -10,11 +10,11 @@
    "started": "2026-12-08",
    "status": "Ongoing",
    "confirmed": "Confirmed",
-   "impact": "Online shopping, Everyday Rewards, BIG W and Milkrun shut in AU and NZ after a second suspected attack; follows a breach of ~14M customer records found 4 Dec. No restore date as of 14 Dec. Stores open.",
+   "impact": "Online shopping for Woolworths AU and NZ, BIG W and Milkrun still offline since 8 Dec, with no restore date; ~14M customer records taken in the first attack found 4 Dec. Stores open with some stock shortages.",
    "affected": 14000000,
    "affected_unit": "records",
-   "source": "iTWire",
-   "url": "https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads"
+   "source": "Otago Daily Times",
+   "url": "https://www.odt.co.nz/business/woolworths-online-services-still-down-changes-made-at-checkouts-mqdtude6"
   },
   {
    "name": "Origin Energy 1Bill attack",
@@ -25,11 +25,11 @@
    "started": "2026-12-14",
    "status": "Ongoing",
    "confirmed": "Confirmed",
-   "impact": "Origin investigating an attack on its bill-management unit 1Bill, which has been taken offline.",
+   "impact": "1Bill bill-management systems and website offline after a breach; Origin says it is unrelated to an earlier hack and doesn't yet know how many of its 4.7M customers had data exposed.",
    "affected": null,
    "affected_unit": "",
-   "source": "Taipei Times (Bloomberg)",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869510"
+   "source": "Yahoo Finance (Bloomberg)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html"
   },
   {
    "name": "Austin Health incident",
@@ -113,13 +113,13 @@
    "sector": "Manufacturing",
    "region": "Global",
    "started": "2026-12-06",
-   "status": "Recovering",
+   "status": "Resolved",
    "confirmed": "Confirmed",
-   "impact": "All 15 battery plants (US, Korea, China, Poland, Indonesia, Canada) halted; filing on 8 Dec said restart mostly complete. Ransomware and data theft not stated.",
+   "impact": "All 15 battery plants halted after a suspected ransomware attack on 6 Dec; all were producing again by 10pm on 9 Dec, about 87 hours later. Full business recovery still under way; no customer data leak confirmed.",
    "affected": null,
    "affected_unit": "",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+   "source": "SecurityWeek",
+   "url": "https://securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack"
   },
   {
    "name": "Standard Chartered online banking suspended",
@@ -128,13 +128,13 @@
    "sector": "Banking",
    "region": "Asia & Africa",
    "started": "2026-12-05",
-   "status": "Recovering",
+   "status": "Resolved",
    "confirmed": "Confirmed",
-   "impact": "Retail online banking suspended after 'unusual but limited activity'; ~45 hours of disruption on Downdetector. Largely restored; Hong Kong online banking still being tested at last report.",
+   "impact": "Retail online banking suspended as a precaution after unusual activity; mobile banking back 6 Dec and Hong Kong online banking 8 Dec. Hong Kong's regulator (HKMA) says it was not a cyberattack or data breach.",
    "affected": null,
    "affected_unit": "",
-   "source": "SCMP",
-   "url": "https://scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity"
+   "source": "The Standard (HK)",
+   "url": "https://www.thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-said-HKMA-chief-executive"
   },
   {
    "name": "Principal Financial systems offline",
@@ -145,11 +145,11 @@
    "started": "2026-12-02",
    "status": "Recovering",
    "confirmed": "Confirmed",
-   "impact": "Customer-facing systems offline from 3 Dec; 401(k) savers locked out ~9 days. Data impact not yet determined as of 11 Dec.",
+   "impact": "Customer systems offline since 3 Dec after suspicious activity on 2 Dec. Restoring in stages; some 401(k) savers still can't change investments or withdraw, and no full restore date as of 14 Dec.",
    "affected": null,
    "affected_unit": "",
-   "source": "InvestmentNews",
-   "url": "https://www.investmentnews.com/retirement-planning/principal-financial-group-cyberattack-locks-millions-out-of-401k-accounts-for-ninth-day/269435"
+   "source": "eSecurity Planet",
+   "url": "https://www.esecurityplanet.com/threats/news-principal-401k-outage-amex-mccormick/"
   },
   {
    "name": "US state unemployment systems attacked",
@@ -285,6 +285,81 @@
    "affected_unit": "",
    "source": "France 24",
    "url": "https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms"
+  },
+  {
+   "name": "Bunnings customer and supplier data breach",
+   "org": "Bunnings",
+   "type": "Data breach",
+   "sector": "Retail",
+   "region": "Australia & NZ",
+   "started": "2026-12-09",
+   "status": "Disclosed",
+   "confirmed": "Confirmed",
+   "impact": "Names, emails and some phone numbers of about 70,000 customers and suppliers accessed in a database; no passwords, card or transaction details. Stores and online trading unaffected.",
+   "affected": 70000,
+   "affected_unit": "records",
+   "source": "Bunnings NZ",
+   "url": "https://www.bunnings.co.nz/data-breach"
+  },
+  {
+   "name": "NZ media companies hit by cyber attacks",
+   "org": "Allied Media, The Spinoff, NZME, RNZ",
+   "type": "Cyberattack",
+   "sector": "Media",
+   "region": "New Zealand",
+   "started": "2026-11-25",
+   "status": "Investigating",
+   "confirmed": "Confirmed",
+   "impact": "A run of attacks on NZ media: RNZ systems hit 25 Nov, Allied Media (Otago Daily Times) subscriber details accessed, The Spinoff ~2% of accounts affected, and NZME investigating access to subscriber systems.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/08/explainer-whats-behind-all-the-cyber-hack-attacks-on-nz-media/"
+  },
+  {
+   "name": "VMware vCenter and ONLYOFFICE flaws exploited",
+   "org": "VMware (Broadcom), ONLYOFFICE",
+   "type": "Vulnerability",
+   "sector": "Technology",
+   "region": "Global",
+   "started": "2026-12-15",
+   "status": "Ongoing",
+   "confirmed": "Confirmed",
+   "impact": "CISA added a vCenter Server authentication flaw (CVE-2026-123903) and an ONLYOFFICE Workspace flaw (CVE-2026-142119) to its exploited list on 15 Dec; US agencies must patch by 18 Dec.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "name": "Palo Alto, Windows, TeamCity and Fortinet flaws exploited",
+   "org": "Palo Alto Networks, Microsoft, JetBrains, Fortinet",
+   "type": "Vulnerability",
+   "sector": "Technology",
+   "region": "Global",
+   "started": "2026-12-10",
+   "status": "Ongoing",
+   "confirmed": "Confirmed",
+   "impact": "Four flaws in PAN-OS, Windows, TeamCity and FortiAnalyzer/FortiManager added to CISA's exploited list on 10 Dec.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "name": "WhatsApp, Linux, Cisco, .NET and F5 flaws exploited",
+   "org": "Meta, Linux, Cisco, Microsoft, F5",
+   "type": "Vulnerability",
+   "sector": "Technology",
+   "region": "Global",
+   "started": "2026-12-09",
+   "status": "Ongoing",
+   "confirmed": "Confirmed",
+   "impact": "Six flaws including WhatsApp, the Linux kernel, Cisco Secure Email Gateway, .NET Framework and F5 added to CISA's exploited list around 9-10 Dec.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
   }
  ]
 }
