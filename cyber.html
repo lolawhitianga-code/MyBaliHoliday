@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B1730">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bali">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Cyber hacks &amp; outages watch · My Bali Holiday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Outfit:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1B1730; --ink-soft:#4A4266;
+  --sand:#FFF3E2; --sand-deep:#F6E3C8; --line:#E4CDA9;
+  --frangipani:#FF4D8D; --lagoon:#0BA5C7; --marigold:#FF9F1C; --pandan:#16A97C; --dusk:#9B5DE5;
+  --alarm:#D62839;
+  --shadow:0 2px 0 rgba(27,23,48,.10), 0 10px 26px -14px rgba(27,23,48,.45);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--sand);color:var(--ink);
+  font-family:'Outfit',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.top{
+  position:relative;text-align:center;color:#fff;
+  padding:calc(20px + env(safe-area-inset-top)) 20px 24px;
+  background:linear-gradient(172deg,#1B1730 0%,#2A2350 55%,#0E5B73 100%);
+}
+.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:6px;
+  background:linear-gradient(90deg,var(--frangipani),var(--marigold),var(--pandan),var(--lagoon),var(--dusk))}
+.back{position:absolute;left:14px;top:calc(14px + env(safe-area-inset-top));color:#fff;text-decoration:none;
+  font-size:14px;opacity:.8}
+.eyebrow{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.7;margin:14px 0 6px}
+h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(28px,8vw,42px);line-height:.98;margin:0;
+  font-variation-settings:'SOFT' 40,'WONK' 1}
+.lede{margin:10px auto 0;max-width:520px;opacity:.85;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:16px 14px 50px}
+h2.sec{font-family:'DM Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--ink-soft);margin:26px 0 10px 2px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow)}
+.tile b{display:block;font-family:'Fraunces',serif;font-weight:700;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{font-size:13px;color:var(--ink-soft)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--sand)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:9px;box-shadow:var(--shadow)}
+.card .head{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.card h3{margin:0;font-size:16px;line-height:1.25}
+.card .meta{font-family:'DM Mono',monospace;font-size:12px;color:var(--ink-soft);margin-top:3px}
+.card p{margin:8px 0 6px;font-size:14.5px}
+.card .src{font-size:13px;color:var(--lagoon)}
+.badge{flex:none;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.b-active{color:var(--alarm)}
+.b-recover{color:#C76B00}
+.b-done{color:var(--pandan)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}
+.links a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 13px;text-decoration:none}
+.links a b{display:block;font-size:15px}
+.links a span{font-size:13px;color:var(--ink-soft)}
+.note{font-size:13px;color:var(--ink-soft);margin-top:24px}
+.msg{padding:14px;text-align:center;color:var(--ink-soft)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="back" href="index.html">← Back</a>
+  <p class="eyebrow">mybaliholiday.kiwi</p>
+  <h1>Cyber hacks &amp;<br>outages watch</h1>
+  <p class="lede" id="lede">Loading…</p>
+</header>
+
+<main>
+  <div class="tiles">
+    <div class="tile"><b id="k-active">—</b><span>Still active</span></div>
+    <div class="tile"><b id="k-attacks">—</b><span>Attacks &amp; breaches</span></div>
+    <div class="tile"><b id="k-outages">—</b><span>Service outages</span></div>
+    <div class="tile"><b id="k-vulns">—</b><span>Flaws being exploited</span></div>
+    <div class="tile"><b id="k-people">—</b><span>People in disclosed breaches</span></div>
+  </div>
+
+  <h2 class="sec">All incidents, newest first</h2>
+  <div class="chips" role="group" aria-label="Filter by type">
+    <button class="chip" data-type="" aria-pressed="true">All</button>
+    <button class="chip" data-type="Cyberattack" aria-pressed="false">Cyberattacks</button>
+    <button class="chip" data-type="Data breach" aria-pressed="false">Data breaches</button>
+    <button class="chip" data-type="Outage" aria-pressed="false">Outages</button>
+    <button class="chip" data-type="Vulnerability" aria-pressed="false">Exploited flaws</button>
+    <button class="chip" data-type="nz" aria-pressed="false">NZ &amp; Australia</button>
+  </div>
+  <div id="list"><p class="msg">Loading…</p></div>
+
+  <h2 class="sec">Check right now</h2>
+  <div class="links">
+    <a href="https://downdetector.co.nz/" target="_blank" rel="noopener"><b>Downdetector NZ</b><span>User-reported outages in New Zealand</span></a>
+    <a href="https://downdetector.com.au/" target="_blank" rel="noopener"><b>Downdetector Australia</b><span>User-reported outages in Australia</span></a>
+    <a href="https://www.ncsc.govt.nz/" target="_blank" rel="noopener"><b>NCSC New Zealand</b><span>NZ government cyber alerts</span></a>
+    <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener"><b>CISA exploited flaws list</b><span>Software bugs under active attack</span></a>
+    <a href="https://azure.status.microsoft/" target="_blank" rel="noopener"><b>Microsoft Azure status</b><span>Cloud service health</span></a>
+    <a href="https://health.aws.amazon.com/health/status" target="_blank" rel="noopener"><b>AWS health</b><span>Amazon cloud service health</span></a>
+    <a href="https://www.cloudflarestatus.com/" target="_blank" rel="noopener"><b>Cloudflare status</b><span>Network and CDN health</span></a>
+    <a href="https://metastatus.com/" target="_blank" rel="noopener"><b>Meta status</b><span>Facebook, Instagram, WhatsApp</span></a>
+  </div>
+
+  <p class="note">Compiled by Claude from news reports found by web search, refreshed about five times a day. Each incident links to the report it came from. Hacker-group claims are marked “claim unverified”.</p>
+</main>
+
+<script>
+const ACTIVE = ["Ongoing","Investigating","Recovering"];
+const badgeClass = s => (s === "Ongoing" || s === "Investigating") ? "b-active"
+                      : (s === "Recovering" || s === "Contained") ? "b-recover" : "b-done";
+const safeUrl = u => /^https?:\/\//.test(u || "") ? u : null;
+const fmtDay = iso => new Date(iso + "T00:00:00Z").toLocaleDateString("en-NZ",{day:"numeric",month:"short",timeZone:"UTC"});
+const fmtBig = n => n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,"") + "M" : n >= 1e3 ? Math.round(n/1e3) + "K" : String(n);
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; };
+
+let rows = [];
+let filter = "";
+
+function renderList(){
+  const list = $("list");
+  const shown = rows
+    .filter(r => !filter || (filter === "nz" ? /new zealand|nz|australia/i.test(r.region) : r.type === filter))
+    .sort((a,b) => b.started.localeCompare(a.started));
+  list.replaceChildren();
+  if(!shown.length){ list.append(el("p","msg","Nothing of this type right now.")); return; }
+  for(const r of shown){
+    const c = el("article","card");
+    const head = el("div","head");
+    const t = el("div");
+    t.append(el("h3",null,r.name), el("div","meta",`${fmtDay(r.started)} · ${r.type} · ${r.region}`));
+    head.append(t, el("span","badge " + badgeClass(r.status), r.status));
+    c.append(head, el("p",null,r.impact));
+    const u = safeUrl(r.url);
+    if(u){ const a = el("a","src","Source: " + r.source); a.href = u; a.target = "_blank"; a.rel = "noopener"; c.append(a); }
+    else c.append(el("span","src","Source: " + r.source));
+    list.append(c);
+  }
+}
+
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  filter = b.dataset.type;
+  document.querySelectorAll(".chip").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+  renderList();
+}));
+
+fetch("cyber-incidents.json", {cache:"no-store"})
+  .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => {
+    rows = d.incidents;
+    const active = rows.filter(r => ACTIVE.includes(r.status)).length;
+    const n = t => rows.filter(r => r.type === t).length;
+    $("k-active").textContent = active;
+    $("k-attacks").textContent = n("Cyberattack") + n("Data breach");
+    $("k-outages").textContent = n("Outage");
+    $("k-vulns").textContent = n("Vulnerability");
+    $("k-people").textContent = fmtBig(rows.filter(r => r.affected_unit === "people").reduce((s,r) => s + (+r.affected || 0), 0));
+    const when = new Date(d.updated).toLocaleString("en-NZ",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+    $("lede").textContent = `${rows.length} incidents from the past fortnight's news; ${active} still active. Updated ${when}.`;
+    renderList();
+  })
+  .catch(() => {
+    $("lede").textContent = "Couldn't load the latest list. Check your connection and try again.";
+    $("list").replaceChildren(el("p","msg","The incident list didn't load."));
+  });
+
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){
+  addEventListener("load", ()=> navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
