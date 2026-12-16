@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:39:30Z",
+ "updated": "2026-12-16T21:39:12Z",
  "incidents": [
   {
    "name": "Woolworths online shopping shut after second attack",
@@ -10,11 +10,11 @@
    "started": "2026-12-08",
    "status": "Ongoing",
    "confirmed": "Confirmed",
-   "impact": "Online shopping for Woolworths AU and NZ, BIG W and Milkrun still offline since 8 Dec, with no restore date; ~14M customer records taken in the first attack found 4 Dec. Stores open with some stock shortages.",
+   "impact": "Online shopping and the app for Woolworths AU and NZ, BIG W and Milkrun offline since 8 Dec; online services not expected back until the new year. ~14M customer records taken in the first attack found 4 Dec. Stores open.",
    "affected": 14000000,
    "affected_unit": "records",
-   "source": "Otago Daily Times",
-   "url": "https://www.odt.co.nz/business/woolworths-online-services-still-down-changes-made-at-checkouts-mqdtude6"
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894"
   },
   {
    "name": "Origin Energy 1Bill attack",
@@ -145,11 +145,11 @@
    "started": "2026-12-02",
    "status": "Recovering",
    "confirmed": "Confirmed",
-   "impact": "Customer systems offline since 3 Dec after suspicious activity on 2 Dec. Restoring in stages; some 401(k) savers still can't change investments or withdraw, and no full restore date as of 14 Dec.",
+   "impact": "Systems offline since 3 Dec after suspicious activity on 2 Dec. Limited 401(k) access restored after 12 days, but no date for full restoration.",
    "affected": null,
    "affected_unit": "",
-   "source": "eSecurity Planet",
-   "url": "https://www.esecurityplanet.com/threats/news-principal-401k-outage-amex-mccormick/"
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/principal-financial-401k-outage-athene-breach/"
   },
   {
    "name": "US state unemployment systems attacked",
@@ -293,13 +293,13 @@
    "sector": "Retail",
    "region": "Australia & NZ",
    "started": "2026-12-09",
-   "status": "Disclosed",
+   "status": "Investigating",
    "confirmed": "Confirmed",
-   "impact": "Names, emails and some phone numbers of about 70,000 customers and suppliers accessed in a database; no passwords, card or transaction details. Stores and online trading unaffected.",
+   "impact": "Names, emails and some phone numbers of about 70,000 customers and suppliers accessed; on 14 Dec Bunnings found further unauthorised access to customer information in Australia and NZ. Stores trading normally.",
    "affected": 70000,
    "affected_unit": "records",
-   "source": "Bunnings NZ",
-   "url": "https://www.bunnings.co.nz/data-breach"
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894"
   },
   {
    "name": "NZ media companies hit by cyber attacks",
@@ -360,6 +360,21 @@
    "affected_unit": "",
    "source": "Security Affairs",
    "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "name": "Athene customer data stolen",
+   "org": "Athene (Apollo)",
+   "type": "Data breach",
+   "sector": "Insurance",
+   "region": "United States",
+   "started": "2026-12-15",
+   "status": "Disclosed",
+   "confirmed": "Confirmed",
+   "impact": "Insurer says hackers using AI hacking tools stole personal information of a 'substantial number of individuals'; disclosed mid-December, exact count not given.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/principal-financial-401k-outage-athene-breach/"
   }
  ]
 }
