@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:39:06Z",
+ "updated": "2026-12-17T21:38:56Z",
  "incidents": [
   {
    "name": "Microsoft 365 outage",
@@ -8,13 +8,13 @@
    "sector": "Technology",
    "region": "Global (mainly Europe)",
    "started": "2026-12-17",
-   "status": "Investigating",
+   "status": "Resolved",
    "confirmed": "Confirmed",
-   "impact": "Repeated sign-in prompts and 503 errors in Teams, OneDrive and other 365 apps; third Microsoft outage in four days.",
+   "impact": "Nearly five hours of sign-in loops and 503 errors in Teams, OneDrive and other 365 apps, mainly Europe; Microsoft restored service the same day.",
    "affected": 200,
    "affected_unit": "Downdetector reports",
-   "source": "BusinessToday",
-   "url": "https://businesstoday.in/technology/news/story/microsoft-365-suffers-outage-again-disrupting-access-to-multiple-apps-574044-2026-12-17"
+   "source": "ETV Bharat",
+   "url": "https://etvbharat.com/en/technology/microsoft-365-login-error-http-503-error-micoroft-365-status-enn26121704844"
   },
   {
    "name": "Munich Re takes systems offline worldwide",
@@ -465,6 +465,21 @@
    "affected_unit": "",
    "source": "1News",
    "url": "https://www.1news.co.nz/2026/12/10/unauthorised-access-crown-law-confirms-it-was-hacked/"
+  },
+  {
+   "name": "NAB online banking knocked out by DDoS attack",
+   "org": "National Australia Bank",
+   "type": "Cyberattack",
+   "sector": "Banking",
+   "region": "Australia",
+   "started": "2026-12-09",
+   "status": "Resolved",
+   "confirmed": "Confirmed",
+   "impact": "Internet banking, app and NAB Connect down for hours; restored the same night; NAB says no evidence customer accounts or data were compromised.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "Forbes Australia",
+   "url": "https://www.forbes.com.au/news/innovation/nab-outages-no-data-breach-ddos-attack/"
   }
  ]
 }
