@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17T05:39:16Z",
+ "updated": "2026-12-17T09:40:09Z",
  "incidents": [
+  {
+   "name": "US Justice Department confirms cyberattack",
+   "org": "US Department of Justice",
+   "type": "Cyberattack",
+   "sector": "Government",
+   "region": "United States",
+   "started": "2026-12-16",
+   "status": "Investigating",
+   "confirmed": "Confirmed",
+   "impact": "DOJ confirmed a breach of a legacy system already being decommissioned, reportedly via the NemesIIS flaw; extent of any data exposure not confirmed.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  {
+   "name": "Alberta government data theft claim",
+   "org": "Government of Alberta",
+   "type": "Data breach",
+   "sector": "Government",
+   "region": "Canada",
+   "started": "2026-12-14",
+   "status": "Investigating",
+   "confirmed": "Claimed",
+   "impact": "Azur Group claims 523 GB of government data from Azure storage (claim unverified); minister says no evidence personal information was compromised, investigation ongoing.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+  },
   {
    "name": "Woolworths online shopping shut after second attack",
    "org": "Woolworths Group",
