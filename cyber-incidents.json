@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:39:12Z",
+ "updated": "2026-12-17T01:39:04Z",
  "incidents": [
   {
    "name": "Woolworths online shopping shut after second attack",
@@ -375,6 +375,36 @@
    "affected_unit": "",
    "source": "Crypto Briefing",
    "url": "https://cryptobriefing.com/principal-financial-401k-outage-athene-breach/"
+  },
+  {
+   "name": "Trend Micro breach via NemesIIS flaw",
+   "org": "Trend Micro",
+   "type": "Data breach",
+   "sector": "Technology",
+   "region": "Global",
+   "started": "2026-12-16",
+   "status": "Disclosed",
+   "confirmed": "Confirmed",
+   "impact": "The security firm disclosed a breach through the NemesIIS IIS flaw (CVE-2026-142748); partner portal login details exposed. Number of customers affected not given.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+  },
+  {
+   "name": "Crown Law confirms it was hacked",
+   "org": "Crown Law Office",
+   "type": "Cyberattack",
+   "sector": "Government",
+   "region": "New Zealand",
+   "started": "2026-12-10",
+   "status": "Investigating",
+   "confirmed": "Confirmed",
+   "impact": "The government's legal adviser confirmed on 10 Dec that an IT system was accessed without authorisation late last month; it says its investigation is at an early stage. What was accessed not stated.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/10/unauthorised-access-crown-law-confirms-it-was-hacked/"
   }
  ]
 }
