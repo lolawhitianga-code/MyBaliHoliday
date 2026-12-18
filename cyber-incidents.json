@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:38:56Z",
+ "updated": "2026-12-18T01:39:00Z",
  "incidents": [
   {
    "name": "Microsoft 365 outage",
@@ -47,19 +47,19 @@
    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
   },
   {
-   "name": "Alberta government data theft claim",
+   "name": "Alberta government data breach",
    "org": "Government of Alberta",
    "type": "Data breach",
    "sector": "Government",
    "region": "Canada",
    "started": "2026-12-14",
    "status": "Investigating",
-   "confirmed": "Claimed",
-   "impact": "Azur Group claims 523 GB of government data from Azure storage (claim unverified); minister says no evidence personal information was compromised, investigation ongoing.",
+   "confirmed": "Confirmed",
+   "impact": "Province confirmed the cyberattack; hackers shared Albertans' personal information online, including health-care numbers, addresses and social insurance numbers (about 500 GB taken).",
    "affected": null,
    "affected_unit": "",
-   "source": "BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321"
   },
   {
    "name": "Woolworths online shopping shut after second attack",
