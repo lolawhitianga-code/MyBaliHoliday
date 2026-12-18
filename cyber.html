@@ -114,7 +114,7 @@ h2.sec{font-family:'DM Mono',monospace;font-weight:500;font-size:11.5px;letter-s
     <a href="https://metastatus.com/" target="_blank" rel="noopener"><b>Meta status</b><span>Facebook, Instagram, WhatsApp</span></a>
   </div>
 
-  <p class="note">Compiled by Claude from news reports found by web search, refreshed about five times a day. Each incident links to the report it came from. Hacker-group claims are marked “claim unverified”.</p>
+  <p class="note">Compiled by Claude from news reports found by web search, refreshed about five times a day. Each incident links to the report it came from. Reports not yet confirmed by the organisation or by solid news coverage are marked UNCONFIRMED.</p>
 </main>
 
 <script>
@@ -141,7 +141,7 @@ function renderList(){
     const c = el("article","card");
     const head = el("div","head");
     const t = el("div");
-    t.append(el("h3",null,r.name), el("div","meta",`${fmtDay(r.started)} · ${r.type} · ${r.region}`));
+    t.append(el("h3",null,r.name), el("div","meta",`${fmtDay(r.started)} · ${r.type} · ${r.region}${r.confirmed === "Claimed" ? " · UNCONFIRMED" : ""}`));
     head.append(t, el("span","badge " + badgeClass(r.status), r.status));
     c.append(head, el("p",null,r.impact));
     const u = safeUrl(r.url);
