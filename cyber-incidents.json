@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-18T01:39:00Z",
+ "updated": "2026-12-18T05:39:10Z",
  "incidents": [
+  {
+   "name": "Yotpo reviews and loyalty platform breach hits retailers",
+   "org": "Yotpo",
+   "type": "Data breach",
+   "sector": "Retail",
+   "region": "Global, New Zealand",
+   "started": "2026-12-10",
+   "status": "Investigating",
+   "confirmed": "Confirmed",
+   "impact": "Yotpo says a third party accessed data from an internal system (no card details or passwords); NZ retailers NZ Muscle, Mocka, Kowtow and KMD Brands among those caught up.",
+   "affected": null,
+   "affected_unit": "",
+   "source": "Stuff",
+   "url": "https://stuff.co.nz/nz-news/361072438/nz-muscle-customers-hit-data-breach-despite-retailer-cutting-ties-provider"
+  },
   {
    "name": "Microsoft 365 outage",
    "org": "Microsoft",
@@ -70,11 +85,11 @@
    "started": "2026-12-08",
    "status": "Ongoing",
    "confirmed": "Confirmed",
-   "impact": "Online shopping and the app for Woolworths AU and NZ, BIG W and Milkrun offline since 8 Dec; online services not expected back until the new year. ~14M customer records taken in the first attack found 4 Dec. Stores open.",
+   "impact": "Online shopping, delivery and Everyday Rewards offline in NZ and Australia since 8 Dec, not back until the new year; Woolworths now says NZ Everyday Rewards members' data may have been accessed; about A$180m in lost sales.",
    "affected": 14000000,
    "affected_unit": "records",
-   "source": "The Post",
-   "url": "https://www.thepost.co.nz/business/361133990/still-no-recovery-timetable-woolworths-pm-asks-kiwis-be-vigilant"
+   "source": "1News",
+   "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
   },
   {
    "name": "Origin Energy 1Bill attack",
