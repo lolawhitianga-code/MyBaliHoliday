@@ -1,7 +1,7 @@
 /* My Bali Holiday — offline shell.
    Bump CACHE when you change a page and want everyone to pick it up. */
 
-const CACHE = "mbh-v84";
+const CACHE = "mbh-v85";
 
 const SHELL = [
   "./",
