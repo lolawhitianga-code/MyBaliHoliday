@@ -246,10 +246,11 @@ input{flex:1 1 190px;min-width:0;min-height:56px;padding:8px 14px;border:3px sol
 @media (min-width:800px){.pull .stripes,.end .stripes{flex-basis:220px}}
 .end rect{fill:var(--teal)}
 .end path:last-child{stroke:var(--choc)}
-.fin{display:grid;justify-items:center;gap:12px;padding:6px 16px 18px}
+.fin{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:6px 16px 18px}
+.fin p{width:100%}
 .fin .go{width:100%;max-width:360px}
 .fin .alt{background:none;color:#fff;border-color:#fff}
-@media (min-width:800px){.fin{display:flex;flex-wrap:wrap;justify-content:center}.fin p{width:100%}.fin .go{width:320px}}
+@media (min-width:800px){.fin .go{width:320px}}
 
 .board{position:relative;display:flex;justify-content:center;padding:10px var(--side) calc(10px + env(safe-area-inset-bottom));background:var(--wood);border-top:4px solid #704A2E}
 .remote{position:relative;display:flex;align-items:center;gap:8px;width:100%;max-width:430px;padding:6px;border-radius:44px;background:var(--dark)}
@@ -451,6 +452,7 @@ dialog::backdrop{background:#000A}
 <p>That's Slide Night. Pick out the bits you like and tell us on your page.</p>
 <a class="go" href="./">Back to your page</a>
 <button class="alt" id="again">Start again</button>
+<a class="alt" href="show.html" aria-label="Next example: The Reunion Show">Next example</a>
 <p>Drawings made for this page. The family and their stories are made up. The two old black and white photos are real.</p>
 </div>
 </div>

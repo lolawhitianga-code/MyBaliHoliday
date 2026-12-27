@@ -279,8 +279,10 @@ details>summary{cursor:pointer;font-weight:700;padding:8px 0}
   .place img,.place.half img{aspect-ratio:3/2}
   .half .tour svg{display:block}
   .half .tour{font-size:20px;margin-left:10px;margin-right:10px;padding:14px 16px 12px;justify-content:start}
-  .looks{grid-template-columns:repeat(3,1fr);gap:32px}
-  .look{grid-template-columns:none;align-content:start;gap:22px}
+  .looks{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+  .look{grid-template:auto 1fr/minmax(0,1fr);align-items:stretch;gap:22px}
+  .look>div{display:flex;flex-direction:column;align-items:flex-start}
+  .look .btn{margin-top:auto}
   .look .phone{width:230px;border-radius:34px;padding:9px}
   .look img{border-radius:26px}
   .sofar{grid-template-columns:auto 1fr;gap:56px;align-items:center;justify-items:start}
@@ -314,7 +316,7 @@ details>summary{cursor:pointer;font-weight:700;padding:8px 0}
 
     <section class="group" id="g-looks" style="padding:10px 0 32px">
       <h2 class="sign">Your website, three ways</h2>
-      <p class="lead">Same reunion, same made-up family, three different looks. Two are ready and there's one more on the way. Nothing you tap in them gets sent.</p>
+      <p class="lead">Same reunion, same made-up family, three different looks. Nothing you tap in them gets sent.</p>
       <div class="looks">
         <article class="look">
           <a class="phone" href="airfield.html" tabindex="-1" aria-hidden="true"><img src="look-airfield.jpg" alt=""></a>
@@ -332,6 +334,15 @@ details>summary{cursor:pointer;font-weight:700;padding:8px 0}
             <p>The lounge room in 1974 with the projector out. One picture at a time, and you swipe.</p>
             <p class="say">Old photos, guess the baby, who's who, recipes, family quiz, TV guide, candles for the ones we miss.</p>
             <a class="btn" href="slide-night.html" aria-label="Open Slide Night">Open it</a>
+          </div>
+        </article>
+        <article class="look">
+          <a class="phone" href="show.html" tabindex="-1" aria-hidden="true"><img src="look-show.jpg" alt=""></a>
+          <div>
+            <h3>The Reunion Show</h3>
+            <p>A country show. The front page is a map, and you tap a tent to go in.</p>
+            <p class="say">Talent show, ferris wheel, clowns, bush olympics, ribbons, raffle, showbags, photo booth.</p>
+            <a class="btn" href="show.html" aria-label="Open The Reunion Show">Open it</a>
           </div>
         </article>
       </div>
@@ -469,7 +480,7 @@ const LOLA = { kty:"EC", crv:"P-256", x:"x-aHkx6lL1CRbw6yz2iKxszRJ6YsgemqKbzmtat
 const KEEP = "prueReunion";
 
 const LOOKS = [
-  { k:"fave", q:"Which one's closest to what you want?", one:["Flight 2821","Slide Night","The road signs on this page","A bit of each"] },
+  { k:"fave", q:"Which one's closest to what you want?", one:["Flight 2821","Slide Night","The Reunion Show","The road signs on this page","A bit of each"] },
   { k:"likes", q:"What do you like, and what would you change?", area:1 }
 ];
 
