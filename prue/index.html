@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B5D3B">
+<meta name="robots" content="noindex">
+<title>Family reunion ahead</title>
+<meta name="description" content="Ideas for Prue's family reunion in Dubbo, and a form to fill us in.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mybaliholiday.kiwi/prue/">
+<meta property="og:title" content="Family reunion ahead">
+<meta property="og:description" content="Ideas for Prue's family reunion in Dubbo, and a form to fill us in.">
+<meta property="og:image" content="https://mybaliholiday.kiwi/prue/share.jpg">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Overpass:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0B5D3B; --yellow:#FFC20E; --brown:#6A3D1A; --blue:#174A8B; --asphalt:#2B2F31;
+  --ink:#1D2224; --soft:#465054; --sky:#E9F1F4; --edge:#8A9CA2; --red:#A8321A;
+  --sign:'Overpass',system-ui,sans-serif; --body:'Atkinson Hyperlegible',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html.bigtext body{zoom:1.16}
+body{
+  margin:0;background:var(--sky);color:var(--ink);font:18px/1.5 var(--body);
+  padding-bottom:calc(92px + env(safe-area-inset-bottom));
+}
+h1,h2,h3,p,fieldset,ol{margin:0;padding:0;border:0}
+h1,h2,h3{font-family:var(--sign);font-weight:800;line-height:1.12;text-wrap:balance}
+a{color:var(--green);font-weight:700}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.slim{max-width:680px}
+.lead{font-size:20px;line-height:1.45;max-width:36em}
+.quiet{color:var(--soft);font-size:16px}
+.err{color:var(--red);font-weight:700}
+
+.sign{
+  background:var(--green);color:#fff;border-radius:12px;padding:20px 22px 17px;
+  box-shadow:inset 0 0 0 4px var(--green),inset 0 0 0 7px #fff;
+}
+.plate{
+  background:var(--yellow);color:var(--ink);border-radius:9px;padding:15px 20px 11px;text-align:center;
+  box-shadow:inset 0 0 0 4px var(--yellow),inset 0 0 0 7px var(--ink),0 3px 8px rgba(0,0,0,.35);
+  font:900 24px/1.08 var(--sign);text-wrap:balance;overflow-wrap:anywhere;
+}
+.diamond{position:relative;display:grid;place-items:center;width:132px;height:132px;color:var(--ink)}
+.diamond::before{
+  content:"";position:absolute;inset:19%;transform:rotate(45deg);border-radius:10px;
+  background:var(--yellow);border:3px solid var(--ink);box-shadow:0 0 0 5px var(--yellow);
+}
+.diamond svg{position:relative;width:46%;height:46%}
+.btn{
+  display:inline-block;border:0;border-radius:10px;padding:17px 24px 13px;text-align:center;text-decoration:none;
+  font:800 20px/1.15 var(--sign);background:var(--green);color:#fff;
+}
+.btn.plain{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2.5px var(--ink)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn.wide{display:block;width:100%}
+
+.aa{
+  position:absolute;z-index:5;right:12px;margin-top:calc(12px + env(safe-area-inset-top));border:0;border-radius:8px;
+  background:#fff;color:var(--ink);padding:10px 13px 8px;font:800 16px/1.1 var(--sign);
+}
+.notice{background:var(--yellow);padding:14px 18px;font-weight:700;text-align:center}
+.notice a{color:var(--ink)}
+
+.hero{position:relative;height:88vh;height:88svh;min-height:540px;max-height:740px;overflow:hidden;background:#23262B}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.roadside{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;padding:58px 18px 0}
+.roadside::before{
+  content:"";position:absolute;left:50%;top:180px;bottom:0;width:13px;margin-left:-6.5px;
+  background:linear-gradient(90deg,#5f686b,#c9d0d2 40%,#6d7679);
+}
+.roadside .diamond{width:clamp(210px,31svh,260px);height:clamp(210px,31svh,260px)}
+.roadside .diamond::before{border-width:5px;border-radius:16px;box-shadow:0 0 0 8px var(--yellow),0 6px 18px rgba(0,0,0,.5)}
+.roadside .diamond svg{width:50%;height:50%}
+.roadside .plate{position:relative;max-width:340px;margin-top:-4px;text-transform:uppercase;white-space:pre-line}
+.roadside h1.plate{font-size:32px}
+.roadside p.plate{margin-top:7px;font-size:22px}
+
+.hello{padding:38px 0 30px;display:grid;gap:14px}
+.hello .lead{font-size:23px}
+.ways{display:grid;gap:4px;padding:18px 14px 14px;max-width:560px}
+.ways button{
+  display:flex;align-items:center;gap:14px;width:100%;border:0;border-radius:6px;background:none;color:#fff;
+  padding:11px 10px 8px;text-align:left;font:800 21px/1.15 var(--sign);
+}
+.ways svg{width:26px;height:26px;flex:none;margin-top:-4px}
+.ways span{margin-left:auto;font-size:18px;color:var(--yellow)}
+
+.group{padding-top:64px;scroll-margin-top:-20px}
+.group h2.sign{display:inline-block;font-size:30px;margin-bottom:16px}
+.group .lead{margin-bottom:28px}
+.star{color:var(--ink);width:19px;height:19px;vertical-align:-3px}
+
+.ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:36px 14px}
+.idea{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.idea>label{display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.idea strong{font:800 20px/1.15 var(--sign);margin-top:7px;text-wrap:balance}
+.idea .star{position:absolute;top:4px;right:calc(50% - 64px);width:26px;height:26px}
+.say{font-size:16.5px;line-height:1.4;color:var(--soft);margin:5px 0 13px}
+.idea>input,.place>input,.chip input,.month input{position:absolute;opacity:0;width:1px;height:1px}
+
+.foot{margin-top:auto;display:flex;align-items:center;gap:18px}
+.pick{
+  display:inline-grid;place-items:center;cursor:pointer;border-radius:8px;padding:13px 14px 9px;background:#fff;
+  box-shadow:inset 0 0 0 2.5px var(--ink);font:800 17px/1.1 var(--sign);
+}
+.pick b{grid-area:1/1;font-weight:inherit}
+.pick b+b{visibility:hidden;display:flex;gap:7px}
+.pick svg{width:17px;height:17px;margin-top:-1px}
+input:checked~.foot .pick{background:var(--green);color:#fff;box-shadow:inset 0 0 0 2.5px var(--green);animation:swing .45s ease-out}
+input:checked~.foot .pick b{visibility:hidden}
+input:checked~.foot .pick b+b{visibility:visible}
+input:focus-visible~.foot .pick{outline:3px solid var(--blue);outline-offset:3px}
+@keyframes swing{0%{transform:rotate(-7deg)}45%{transform:rotate(4deg)}100%{transform:none}}
+
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(136px,40%),1fr));gap:36px 14px}
+.place{position:relative;display:flex;flex-direction:column;grid-column:1/-1}
+.place.half{grid-column:auto}
+.place>label{cursor:pointer}
+.place img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.place.half img{aspect-ratio:1/.92}
+.tour{
+  --c:var(--brown);position:relative;display:flex;align-items:center;gap:10px;background:var(--c);color:#fff;border-radius:9px;
+  padding:14px 13px 12px;box-shadow:inset 0 0 0 3px var(--c),inset 0 0 0 5px #fff;font:800 19px/1.12 var(--sign);
+}
+.tour svg{width:36px;height:36px;flex:none;margin-top:-3px}
+.tour.stay{--c:var(--blue)}
+img+.tour{margin:-30px 10px 0}
+.half .tour{padding:12px 10px 10px;font-size:17px;margin-left:0;margin-right:0;justify-content:center}
+.half .tour svg{display:none}
+.place .say{display:block;margin-top:10px}
+.half .foot{flex-wrap:wrap;gap:10px 14px}
+
+.getting{display:grid;gap:10px;max-width:560px;margin-bottom:34px;font:800 20px/1.2 var(--sign)}
+.getting h3{font-size:24px;padding-bottom:4px}
+.getting div{display:flex;justify-content:space-between;gap:16px}
+.getting span{color:var(--yellow);text-align:right}
+
+.days{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
+.days h3{font-size:23px;margin-bottom:6px}
+.days dl{margin:0;display:grid;grid-template-columns:64px 1fr;gap:8px 12px;border-top:4px solid var(--ink);padding-top:12px}
+.days dt{font:800 17px/1.5 var(--sign);padding-top:2px}
+.days dd{margin:0;line-height:1.4;padding-top:1px}
+
+.sofar{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;justify-items:center;padding:64px 0 20px}
+.phone{width:270px;max-width:100%;border-radius:38px;background:var(--ink);padding:11px;box-shadow:0 18px 36px -14px rgba(29,34,36,.55)}
+.screen{min-height:300px;padding-bottom:22px;border-radius:28px;background:#fff;overflow:hidden;text-align:center}
+.screen .top{background:var(--green);color:#fff;padding:24px 14px 11px;font:900 19px/1.12 var(--sign);overflow-wrap:anywhere}
+.screen .top small{display:block;color:var(--yellow);font-size:14px;margin-top:5px}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;justify-items:center;padding:12px 8px}
+.apps .diamond{width:54px;height:54px}
+.apps .diamond::before{border-width:1.5px;border-radius:5px;box-shadow:0 0 0 2.5px var(--yellow)}
+.apps .square{display:grid;place-items:center;width:42px;height:42px;margin:6px;border-radius:7px;background:var(--brown);color:#fff}
+.apps .square.stay{background:var(--blue)}
+.apps .square svg{width:26px;height:26px}
+.sofar h2{font-size:32px;margin-bottom:8px}
+.sofar .btn{margin-top:18px}
+
+.board{background:var(--green);color:#fff;padding:calc(20px + env(safe-area-inset-top)) 0 24px;margin-bottom:28px}
+.board a{color:#fff;display:inline-block;padding:4px 0 18px}
+.board h1{font-size:36px;display:flex;align-items:center;gap:14px}
+.num{
+  flex:none;min-width:50px;padding:10px 8px 6px;border:3px solid #fff;border-radius:9px;color:var(--yellow);
+  font:900 26px/1 var(--sign);text-align:center;
+}
+.road{list-style:none;position:relative;display:grid;gap:15px;padding-left:80px;margin:40px 0 30px}
+.road::before{
+  content:"";position:absolute;left:0;top:-18px;bottom:-18px;width:60px;
+  background:repeating-linear-gradient(#fff 0 22px,transparent 22px 46px) 50% 0/4px 100% no-repeat,var(--asphalt);
+}
+.road li{position:relative}
+.road a{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font:800 22px/1.15 var(--sign);padding:16px 18px 14px}
+.road .num{min-width:42px;font-size:21px;padding:9px 6px 5px;border-width:2.5px}
+.road a small{display:block;font:400 17px/1.35 var(--body);margin-top:3px}
+.road .van{
+  position:absolute;left:-80px;top:50%;width:60px;height:60px;margin-top:-30px;display:grid;place-items:center;
+  background:var(--asphalt);color:var(--yellow);
+}
+.road .van svg{width:50px;height:50px}
+
+.q{margin-bottom:32px;min-width:0}
+.q>label,.q>legend{display:block;font:800 21px/1.25 var(--sign);margin-bottom:8px;padding:0}
+.tip{color:var(--soft);font-size:16.5px;line-height:1.4;margin:-3px 0 10px}
+input:not([type=radio],[type=checkbox]),select,textarea{
+  display:block;width:100%;min-height:54px;border:2px solid var(--edge);border-radius:9px;background:#fff;padding:12px 14px;
+}
+textarea{min-height:112px;resize:vertical}
+input[type=date]{-webkit-appearance:none;appearance:none;min-width:0;text-align:left}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-offset:0;border-color:var(--blue)}
+::placeholder{color:#6B7A80;opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{position:relative;cursor:pointer}
+.chip span{display:block;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 2px var(--edge);padding:12px 15px 11px}
+.chip input:checked+span{background:var(--green);color:#fff;box-shadow:none;font-weight:700}
+.chip input:focus-visible+span,.month input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
+.pair{margin-bottom:36px}
+.pair .q{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-bottom:10px}
+.pair .q>label{flex:0 0 134px;font-size:19px;margin:4px 0 0}
+.pair .q>input{flex:1 1 150px}
+
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.month{position:relative;cursor:pointer}
+.month span{
+  display:block;height:100%;border-radius:8px;padding:12px 11px 9px;background:var(--heat);
+  font-size:15px;line-height:1.3;box-shadow:inset 0 0 0 2px transparent;
+}
+.month b{display:block;font:800 20px/1.1 var(--sign)}
+.month input:checked+span{background:var(--green);color:#fff}
+.dates{margin:12px 0 0;padding-left:20px;font-size:16.5px}
+details>summary{cursor:pointer;font-weight:700;padding:8px 0}
+.ourpick{background:#fff;border-radius:12px;padding:20px;margin-top:18px;display:grid;gap:10px;justify-items:start}
+.ourpick h3{font-size:22px}
+
+.tally{font:800 22px/1.3 var(--sign);margin:26px 0 8px}
+.twice{background:var(--yellow);border-radius:9px;padding:12px 15px;margin-bottom:14px}
+.fams{display:grid;gap:14px;margin:14px 0 18px}
+.fam{display:grid;gap:9px;width:100%;border:0;border-radius:12px;background:#fff;padding:16px;text-align:left}
+.fam .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rego{
+  background:var(--yellow);border:2.5px solid var(--ink);border-radius:7px;padding:8px 13px 4px;overflow-wrap:anywhere;
+  font:900 19px/1.15 var(--sign);letter-spacing:.05em;text-transform:uppercase;
+}
+.fam em{font-style:normal;font-weight:700;color:var(--green);text-decoration:underline}
+.edit{background:#fff;border-radius:12px;padding:22px 16px}
+.folk{display:flex;flex-wrap:wrap;gap:7px;margin:-18px 0 30px}
+.folk span{background:var(--sky);border-radius:6px;padding:6px 10px 5px;font-weight:700;font-size:16.5px}
+.more{border-top:2px solid var(--sky);padding-top:10px;margin-bottom:20px}
+.more>summary{font:800 20px/1.3 var(--sign);padding:10px 0 18px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:-18px 0 32px}
+.tag{width:136px;border-radius:9px;overflow:hidden;background:#fff;text-align:center;box-shadow:0 2px 5px rgba(29,34,36,.22)}
+.tag i{display:block;background:var(--c);color:#fff;font:800 15px/1 var(--sign);padding:10px 6px 7px}
+.tag b{display:block;padding:9px 8px 10px;line-height:1.2;overflow-wrap:anywhere}
+
+.linkbox{display:grid;gap:12px;background:#fff;border-radius:12px;padding:20px;margin:26px 0}
+.linkbox h2{font-size:23px}
+.linkbox input{font-size:16px}
+.credits{padding:54px 0 20px;font-size:15px;line-height:1.5;color:var(--soft)}
+.credits a{color:inherit;font-weight:400}
+
+.nav{
+  position:fixed;z-index:9;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px;
+  background:var(--asphalt);padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+}
+.nav a{
+  display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;border-radius:9px;color:#fff;text-decoration:none;
+  font:800 18px/1 var(--sign);padding-top:4px;
+}
+.nav a[aria-current]{background:var(--green);box-shadow:inset 0 0 0 2.5px #fff}
+.nav b{background:var(--yellow);color:var(--ink);border-radius:6px;padding:6px 8px 3px;font-weight:900;font-size:16px}
+
+@media(min-width:760px){
+  .hello{padding-top:56px}
+  .hello .lead{font-size:26px}
+  .ideas{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:46px 24px}
+  .places{grid-template-columns:repeat(3,1fr);gap:46px 24px}
+  .place{grid-column:auto}
+  .place img,.place.half img{aspect-ratio:3/2}
+  .half .tour svg{display:block}
+  .half .tour{font-size:20px;margin-left:10px;margin-right:10px;padding:14px 16px 12px;justify-content:start}
+  .sofar{grid-template-columns:auto 1fr;gap:56px;align-items:center;justify-items:start}
+  .nav{left:50%;right:auto;width:520px;margin-left:-260px;border-radius:14px 14px 0 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pick{animation:none!important}}
+</style>
+</head>
+<body>
+<p id="notice" class="notice" role="status" hidden></p>
+<p id="inapp" class="notice" hidden>You've opened this inside another app. <a id="jump">Open it in your normal browser</a> so your answers don't go missing.</p>
+<button type="button" class="aa" id="aa"></button>
+
+<section class="view" id="v-ideas">
+  <header class="hero">
+    <picture>
+      <source media="(min-width:760px)" srcset="beni-sunset-wide.jpg">
+      <img src="beni-sunset.jpg" alt="Sunset over a country road at Beni, near Dubbo">
+    </picture>
+    <div class="roadside">
+      <span class="diamond"><svg aria-hidden="true"><use href="#i-giraffe"/></svg></span>
+      <h1 class="plate" id="heroName"></h1>
+      <p class="plate" id="heroWhen"></p>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="hello">
+      <p class="lead">G'day Prue. You loved the Christmas app, so here's what one could do for your family reunion. Tap the signs you like, then fill us in on who's coming, and we'll build it from there.</p>
+      <p>At Christmas 37 of you opened the app. You made more than 340 guesses at the baby photos and put up more than 70 photos of your own.</p>
+    </div>
+    <nav class="sign ways" id="ways" aria-label="Jump to"></nav>
+    <div id="groups"></div>
+
+    <section class="group" id="g-weekend">
+      <h2 class="sign">A weekend in Dubbo</h2>
+      <p class="lead">Just an example, to get you thinking. Shift it round however you like.</p>
+      <div class="days" id="days"></div>
+    </section>
+
+    <section class="group slim" style="margin:0">
+      <div class="q">
+        <label for="k-own">What have we missed?</label>
+        <p class="tip">Your own ideas, family traditions, anything you've seen somewhere else.</p>
+        <textarea id="k-own" data-k="own"></textarea>
+      </div>
+    </section>
+
+    <section class="sofar">
+      <div class="phone" aria-hidden="true"><div class="screen">
+        <p class="top"><span id="pvName"></span><small id="pvWhen"></small></p>
+        <div class="apps" id="apps"></div>
+      </div></div>
+      <div>
+        <h2>Your site so far</h2>
+        <p class="lead" id="pvSay"></p>
+        <a class="btn" href="#form">Now tell us who's coming</a>
+      </div>
+    </section>
+
+    <footer class="credits">
+      <p>Opening hours and other details came from each place's own website or Visit NSW in December 2026. Check with them before you book.</p>
+      <p>Photos from Wikimedia Commons, cropped:
+        <a href="https://commons.wikimedia.org/wiki/File:Sunset_at_Beni_near_Dubbo.jpg">Sunset at Beni</a> by Maksym Kozlenko (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>),
+        <a href="https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_-Taronga_Western_Plains_Zoo,_near_Dubbo,_New_South_Wales,_Australia-8a.jpg">giraffes</a> by servantofchaos (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>),
+        <a href="https://commons.wikimedia.org/wiki/File:Dubbo_-_Goal_Entrance-1%2B_(2150759677).jpg">gaol door</a> by Sheba_Also (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>),
+        <a href="https://commons.wikimedia.org/wiki/File:Wellington_Caves,_Wellington,_NSW,_2022,_12.jpg">Wellington Caves</a> by Kgbo (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>),
+        <a href="https://commons.wikimedia.org/wiki/File:Macquarie_River_(Wambuul)_in_Dubbo,_NSW_2026_1.jpg">Macquarie River</a> by SnowyRiver28 (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+      <p>Sign pictures by <a href="https://game-icons.net">game-icons.net</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>) and Microsoft Fluent Emoji (MIT).</p>
+    </footer>
+  </div>
+</section>
+
+<section class="view" id="v-form" hidden>
+  <header class="board"><div class="wrap slim"><a href="#ideas">&larr; Ideas</a><h1>Your form</h1></div></header>
+  <div class="wrap slim">
+    <p class="lead">Seven stops, any order. Skip whatever you don't know yet.</p>
+    <p class="quiet" id="saved" style="margin-top:8px"></p>
+    <ol class="road" id="road"></ol>
+  </div>
+</section>
+
+<div id="stops"></div>
+
+<section class="view" id="v-sent" hidden>
+  <header class="board"><div class="wrap slim"><a href="#form">&larr; All stops</a><h1>Sent. Thanks, Prue</h1></div></header>
+  <div class="wrap slim">
+    <p class="lead">It's saved where Lola can read it. Give her a nudge so she knows to look. You can change anything and send it again, any time.</p>
+    <p style="margin-top:22px"><button type="button" class="btn" id="tell">Let Lola know it's there</button></p>
+    <div class="linkbox">
+      <h2>Your link to carry on later</h2>
+      <p>This phone remembers your answers for now. To carry on from another phone, or after a few weeks away, open this link. It shows everything you've put in, so only share it with someone helping you.</p>
+      <input id="mine" readonly aria-label="Your link">
+      <p class="row"><button type="button" class="btn" id="copy">Copy my link</button><button type="button" class="btn plain" id="share">Send it to myself</button></p>
+    </div>
+    <p class="row"><a class="btn plain" href="#form">Back to the form</a><a class="btn plain" href="#ideas">Back to the ideas</a></p>
+  </div>
+</section>
+
+<nav class="nav" aria-label="Main">
+  <a href="#ideas">Ideas <b id="count" hidden></b></a>
+  <a href="#form">Form</a>
+  <a href="#send">Send</a>
+</nav>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-giraffe" viewBox="0 0 32 32"><g fill="none"><g fill="currentColor" clip-path="url(#SVGkRCCwb7V)"><path d="M17.5 15.25v2.5c0 .14.11.25.25.25h3c.14 0 .25-.11.25-.25v-.65c0-.07-.03-.13-.07-.18l-1.85-1.85a.3.3 0 0 0-.18-.07h-1.15c-.14 0-.25.11-.25.25m5.25-.25H20.6c-.22 0-.33.27-.18.43l2.15 2.15c.16.15.43.04.43-.18v-2.15c0-.14-.11-.25-.25-.25m-1 3.67h-4.5c-.14 0-.25.11-.25.25v1.86c0 .17.17.29.33.24l2.62-.88c.03-.01.05-.01.08-.01h1.73c.14 0 .25-.11.25-.25v-.95c-.01-.15-.12-.26-.26-.26M9.77 12.72L8.99 9.2a.24.24 0 0 0-.24-.2h-.5c-.14 0-.25.11-.25.25v3.52c0 .14.11.25.25.25h1.28c.16 0 .27-.14.24-.3m.22 6.66c-.29 0-.54-.2-.61-.47c-.108-.44-.278-1.225-.44-1.97a80 80 0 0 0-.38-1.7c-.03-.13.06-.24.18-.24h1.05c.13 0 .24.08.29.2l.27.69c.03.06.1.11.18.11h2.27c.13 0 .26.05.35.15l.71.71c.09.09.15.22.15.35v1.98c0 .1-.08.19-.19.19zm4.93-2.46l-.85-.85a.26.26 0 0 1-.07-.17v-.65c0-.14.11-.25.24-.25h1.94c.14 0 .25.11.25.25v1.5c0 .14-.11.25-.25.25H15.1c-.06 0-.13-.03-.18-.08m.33 4.07h.94c.14 0 .25-.11.25-.25v-2.49c0-.14-.11-.25-.25-.25h-.94c-.14 0-.25.11-.25.25v2.49c0 .14.11.25.25.25M6.49 9.3l.36 1.6c.01.06.06.1.12.1h.43c.07 0 .12-.06.12-.12V9.25c.01-.14-.11-.25-.24-.25h-.54c-.16 0-.28.15-.25.3m1.51 5c0 .11.09.19.19.19h1.62c.11 0 .19-.08.19-.19v-.57a.19.19 0 0 0-.19-.19H8.19a.19.19 0 0 0-.19.19zm2.46 5.7h3.36c.1 0 .19.08.19.19v.62c0 .1-.08.19-.19.19h-2.67c-.1 0-.19-.04-.26-.11l-.57-.56a.194.194 0 0 1 .14-.33M8.25 7.93a.41.41 0 1 1-.82 0a.41.41 0 0 1 .82 0m15.46 11.93v-1.27c0-.21.24-.33.4-.2l.79.62c.06.05.1.12.1.2v.65c0 .14-.11.25-.25.25h-.79c-.14 0-.25-.11-.25-.25m-.73 1.38a.74.74 0 1 1-1.48 0a.74.74 0 0 1 1.48 0m1.19-3.66a.39.39 0 1 0 0-.78a.39.39 0 0 0 0 .78M5.81 6.44c0 .28.22.5.5.5c.27 0 .5-.22.5-.5v-.38c0-.28-.22-.5-.5-.5s-.5.22-.5.5z"/><path d="M6 0a1 1 0 0 0-1 1v1.326a4.03 4.03 0 0 0-1.985 1.84A3.005 3.005 0 0 0 1 7a3.003 3.003 0 0 0 2.841 2.996l2.066 9.284A6.02 6.02 0 0 0 9 23.325v.87l-1.94 4.743l-.016.046C6.574 30.314 7.464 32 9.16 32h1.64c.937 0 1.746-.575 2.083-1.408l1.772-4.344l.386.47a.2.2 0 0 1 .043.115v4.386c0 .423.34.763.763.763h1.578a.76.76 0 0 0 .667-.39c.35.253.792.408 1.308.408h1.35a2.48 2.48 0 0 0 2.014-1.018l2.335-3.111l.006-.007q.289-.389.49-.83l.73.556l.003.002a.15.15 0 0 1 .064.127v3.584c0 .41.33.772.777.753h1.567a.76.76 0 0 0 .764-.764v-5.376c0-.568-.234-1.116-.631-1.513l-1.339-1.338a.5.5 0 0 1-.138-.343v-.333A3.6 3.6 0 0 0 28 20.38v-1.56l.66.72a4.72 4.72 0 0 1 1.29 2.606a.92.92 0 0 0-.42.774v1.18c0 .22.18.4.4.4h.21c.68 0 1.23-.57 1.23-1.25v-.33a.92.92 0 0 0-.399-.76a5.67 5.67 0 0 0-1.591-3.32l-1.395-1.509A5.75 5.75 0 0 0 22.25 12h-9.738l-1.03-4.64a3.49 3.49 0 0 0 2.338-2.264C14.333 3.555 13.173 2 11.58 2H10V1a1 1 0 0 0-2 0v1H7V1a1 1 0 0 0-1-1m5 22.17c0-.14-.1-.26-.24-.3a4 4 0 0 1-2.9-3.02L5.446 8h-.009l-.652-2.901A2.03 2.03 0 0 1 6.59 4h4.99c.25 0 .42.24.34.47a1.46 1.46 0 0 1-.34.57a1.5 1.5 0 0 1-1.08.46H9.02l1.67 7.52c.051.225.16.425.31.585V15.1c0 .14.11.25.25.25h1.5c.14 0 .25-.11.25-.25V14h9.25c2.07 0 3.75 1.68 3.75 3.75v2.63c0 .89-.72 1.62-1.62 1.62a.38.38 0 0 0-.38.38v2.79c0 .54-.18 1.07-.5 1.5l-2.35 3.13l-.002.003a.48.48 0 0 1-.398.197H19.4c-.18 0-.3-.2-.22-.37l1.69-3.37c.08-.17.13-.37.13-.56v-3.39c0-.17-.14-.31-.31-.31h-7.38c-.17 0-.31.14-.31.31v2.2c0 .32-.06.64-.18.94l-1.79 4.39a.3.3 0 0 1-.05.08a.24.24 0 0 1-.18.08H9.16c-.17 0-.29-.18-.23-.35l2-4.89a.8.8 0 0 0 .07-.349zM3.963 6l.45 2H4c-.55 0-1-.45-1-1c0-.537.43-.98.963-1M19 25.528l-.812 1.62v-.714c0-.498-.18-.974-.475-1.35L16.825 24H19z"/></g><defs><clipPath id="SVGkRCCwb7V"><path fill="#fff" d="M0 0h32v32H0z"/></clipPath></defs></g></symbol>
+<symbol id="i-elephant" viewBox="0 0 32 32"><g fill="none"><g fill="currentColor" clip-path="url(#SVGkRCCwb7V)"><path d="M6.49 13.755c0 .42.33.75.75.75s.75-.33.75-.75v-.63c0-.42-.33-.75-.75-.75s-.75.33-.75.75z"/><path d="M7.03 4.05h12.32A12.63 12.63 0 0 1 31.99 16.7V28a3.234 3.234 0 0 1-3.226 3.23h-2.74a3.234 3.234 0 0 1-3.23-3.23v-3.299a.3.3 0 0 0-.3-.3H20.25v5.369c0 .68-.55 1.23-1.23 1.23h-2.74c-.68 0-1.23-.55-1.23-1.23v-1.29q0-.065.007-.134c-1.178 1.715-2.43 2.88-4.003 2.88h-2.74q-.112 0-.217-.01h-.009l-.1-.009a3 3 0 0 1-2.478-1.788a3.1 3.1 0 0 1-.265-1.519A5.24 5.24 0 0 1 1.1 25.773A5.94 5.94 0 0 1 0 22.28v-11.2a7.04 7.04 0 0 1 7.03-7.03m16.396 2.808a10.6 10.6 0 0 0-4.076-.808h-3.957a10.44 10.44 0 0 1 5.69 7.49l.001.003a2.44 2.44 0 0 1-2.404 2.877h-6.41a2.44 2.44 0 0 1-2.44-2.44V6.05h-2.8A5.027 5.027 0 0 0 2 11.08v11.201a3.95 3.95 0 0 0 .718 2.31a3.22 3.22 0 0 0 2.688 1.313a1.375 1.375 0 0 0 0-2.75a.7.7 0 0 1-.327-.061a.4.4 0 0 1-.142-.126a1.23 1.23 0 0 1-.187-.688v-1.197a4 4 0 0 1-.39.018c-.776 0-1.4-.624-1.4-1.4s.624-1.4 1.4-1.4a1.33 1.33 0 0 0 1.33-1.33v-.5h2.803l-.003.503a4.14 4.14 0 0 1-1.002 2.685a4.2 4.2 0 0 1 2.102 2.097a3.43 3.43 0 0 1-.43 3.38l-1.71 2.35a1.092 1.092 0 0 0 .788 1.745h2.813c1.372 0 2.972-2.9 4-4.764l.269-.486a2.6 2.6 0 0 1 2.18-1.57h4.99a2.3 2.3 0 0 1 2.3 2.3V28a1.23 1.23 0 0 0 1.23 1.23h2.74A1.23 1.23 0 0 0 29.99 28V16.7a10.63 10.63 0 0 0-6.564-9.842m-11.62-.808h-.976v7.93c0 .8.65 1.44 1.44 1.44h6.41c.9 0 1.58-.81 1.42-1.7a9.43 9.43 0 0 0-8.27-7.667zM4.36 19.3c-.224 0-.4.176-.4.4s.176.4.4.4a3.14 3.14 0 0 0 3.088-2.63h-.812A2.33 2.33 0 0 1 4.36 19.3"/></g><defs><clipPath id="SVGkRCCwb7V"><path fill="#fff" d="M0 0h32v32H0z"/></clipPath></defs></g></symbol>
+<symbol id="i-baby" viewBox="0 0 32 32"><g fill="currentColor"><path d="M12.941 3.07A4.24 4.24 0 0 1 15.82 2c1.033.014 1.981.4 2.714 1.029a4.26 4.26 0 0 1 1.372 2.238q.116.48.114.993c0 1.88-1.21 3.47-2.89 4.04a.542.542 0 0 1-.57-.88c.5-.57.8-1.31.81-2.13A3.23 3.23 0 0 0 16.426 5h-2.329a7.87 7.87 0 0 0-4.706 1.59c-2.353 1.773-3.642 4.736-3.35 7.788l.248 2.243a1 1 0 0 1-.623 1.038a2.251 2.251 0 0 0 .477 4.313a1 1 0 0 1 .834.852c.297 2.176 1.458 3.688 3.076 4.683C11.7 28.519 13.837 29 16 29s4.3-.481 5.947-1.493c1.618-.995 2.779-2.507 3.076-4.683a1 1 0 0 1 .834-.852a2.25 2.25 0 0 0 .477-4.313a1 1 0 0 1-.623-1.038l.248-2.243c.292-3.052-.997-6.015-3.35-7.788a8 8 0 0 0-1.623-.944a5.2 5.2 0 0 0-.914-2.398a10 10 0 0 1 3.736 1.741l.003.002c2.93 2.207 4.497 5.86 4.138 9.586l-.001.014l-.174 1.568a4.251 4.251 0 0 1-.887 7.609c-.524 2.482-1.99 4.273-3.892 5.442C20.953 30.466 18.425 31 16 31c-2.426 0-4.953-.534-6.995-1.79c-1.902-1.17-3.367-2.96-3.893-5.442a4.251 4.251 0 0 1-.886-7.609l-.174-1.568l-.001-.014c-.36-3.725 1.208-7.38 4.138-9.586l.003-.002a9.93 9.93 0 0 1 4.749-1.92"/><path d="M12.985 23.23a6.4 6.4 0 0 0 3.007.733a6.54 6.54 0 0 0 3.027-.733c.299-.15.607.191.428.472a4.1 4.1 0 0 1-3.445 1.887a4.09 4.09 0 0 1-3.445-1.887c-.19-.29.13-.632.428-.472m3.017-.58c.483 0 .914-.245 1.16-.613a.504.504 0 0 0-.42-.787h-1.479c-.41 0-.657.46-.421.787c.246.378.678.613 1.16.613M10.71 17c-1.61 0-2.97 1.126-3.34 2.648c-.11.436.22.852.66.852H9.1a2.2 2.2 0 0 1 2.12-2.78c1.22 0 2.2.99 2.21 2.2c0 .2-.03.39-.08.58h.18c.35 0 .63-.325.56-.68c-.31-1.603-1.71-2.82-3.38-2.82m10 0c1.61 0 2.97 1.126 3.34 2.648a.683.683 0 0 1-.66.852h-1.07a2.2 2.2 0 0 0-2.12-2.78c-1.22 0-2.21.99-2.21 2.2c0 .2.03.39.08.58h-.18a.573.573 0 0 1-.56-.68c.31-1.603 1.7-2.82 3.38-2.82"/><path d="M12.48 19.92c0-.7-.56-1.26-1.26-1.26c-.273 0-.524.085-.729.23q.038.079.039.17a.39.39 0 0 1-.477.38a1.27 1.27 0 0 0 .047 1.06h2.23c.09-.17.15-.37.15-.58m7.26-1.174q.216-.084.46-.086c.7 0 1.26.56 1.26 1.26c0 .21-.05.41-.14.58h-2.23c-.1-.17-.15-.37-.15-.58c0-.261.078-.503.212-.704a.39.39 0 1 0 .588-.47M9.648 15.551c.521-.185 1.268-.326 2.255-.233a.5.5 0 1 0 .094-.995c-1.133-.107-2.026.052-2.685.286a.5.5 0 0 0 .336.942m12.57-.941c-.659-.235-1.552-.394-2.685-.287a.5.5 0 1 0 .094.995c.987-.093 1.734.048 2.255.233a.5.5 0 0 0 .336-.942"/></g></symbol>
+<symbol id="i-spiral-calendar" viewBox="0 0 32 32"><g fill="currentColor"><path d="M20.5 19.2a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7h-2.6a.7.7 0 0 1-.7-.7zm-13-5a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7H8.2a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm5.5-.3a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7h-2.6a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm5.5-.3a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7h-2.6a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm-14 4.7a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7H8.2a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm5.5-.3a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7h-2.6a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm-7.5 4.7a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7H8.2a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2zm5.5-.3a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .7.7v2.6a.7.7 0 0 1-.7.7h-2.6a.7.7 0 0 1-.7-.7zm1 .3v2h2v-2z"/><path d="M15.011 5q-.01.135-.011.27a3.27 3.27 0 0 0 2.395 3.152c.46.127.855-.27.855-.748c0-.351-.292-.626-.62-.753A1.77 1.77 0 0 1 16.52 5h3.491q-.01.135-.011.27a3.27 3.27 0 0 0 2.395 3.152c.46.127.855-.27.855-.748c0-.351-.292-.626-.62-.753A1.77 1.77 0 0 1 21.52 5h5.721C29.311 5 31 6.691 31 8.785V26.24c0 2.62-2.125 4.76-4.759 4.76H5.76A4.77 4.77 0 0 1 1 26.24V8.785C1 6.691 2.69 4.99 4.759 5h.252a3.27 3.27 0 0 1 5.759-1.838A3.26 3.26 0 0 1 13.27 2c1.003 0 1.9.451 2.5 1.162A3.26 3.26 0 0 1 18.27 2c1.003 0 1.9.451 2.5 1.162A3.27 3.27 0 0 1 26.529 5h-1.51a1.77 1.77 0 0 0-3.493-.034l.003.034h-1.518l.003-.034a1.77 1.77 0 0 0-3.488 0l.003.034zm-3.49 0h-1.51q-.01.135-.011.27a3.27 3.27 0 0 0 2.395 3.152c.46.127.855-.27.855-.748c0-.351-.292-.626-.62-.753A1.77 1.77 0 0 1 11.52 5h3.491l.003-.034a1.77 1.77 0 0 0-3.488 0l.003.034zm-6.515.073a3.27 3.27 0 0 0 2.389 3.348c.46.128.855-.27.855-.747c0-.351-.292-.626-.62-.753A1.77 1.77 0 0 1 6.52 5h3.491l.003-.034A1.77 1.77 0 0 0 6.52 5h-.76a3.7 3.7 0 0 0-.753.073M3 26.24A2.77 2.77 0 0 0 5.759 29H22.51v-1.5H21.2a.7.7 0 0 1-.7-.7v-2.6a.7.7 0 0 1 .7-.7h2.6a.7.7 0 0 1 .2.029a4.24 4.24 0 0 1 2.77-1.029H29V11H3zm20.51.52v2.033l5.293-5.293H26.77a3.27 3.27 0 0 0-3.26 3.26M21.5 24.5v2h1.018v-.013l.004-.046a4.2 4.2 0 0 1 .64-1.941z"/></g></symbol>
+<symbol id="i-camera" viewBox="0 0 32 32"><g fill="currentColor"><path d="M18 21a2 2 0 1 1-4 0a2 2 0 0 1 4 0"/><path d="M16 27a6 6 0 1 0 0-12a6 6 0 0 0 0 12m0-2a4 4 0 1 1 0-8a4 4 0 0 1 0 8"/><path d="M5.5 10a.5.5 0 0 0-.5.5v.5H4a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h24a3 3 0 0 0 3-3V14a3 3 0 0 0-3-3h-1v-.5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0-.5.5v.5H9v-.5a.5.5 0 0 0-.5-.5zM3 14a1 1 0 0 1 1-1h24a1 1 0 0 1 1 1v1h-9.392A7 7 0 0 1 23 21a7 7 0 0 1-3.392 6H29v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-1h9.392A7 7 0 0 1 9 21a7 7 0 0 1 3.392-6H3z"/></g></symbol>
+<symbol id="i-speech-balloon" viewBox="0 0 32 32"><path fill="currentColor" d="M30.36 12.703C28.498 9.756 23.863 4 16 4S3.503 9.756 1.64 12.703a4.27 4.27 0 0 0 0 4.594c.868 1.373 2.305 3.307 4.36 5.005v4.2a1.5 1.5 0 0 0 2.184 1.335l4.35-2.23A15.3 15.3 0 0 0 16 26c7.862 0 12.497-5.756 14.36-8.703a4.27 4.27 0 0 0 0-4.594M16 6c6.79 0 10.903 4.978 12.67 7.772a2.27 2.27 0 0 1 0 2.456C26.903 19.022 22.79 24 16 24c-1.2 0-2.311-.154-3.337-.422l-.37-.096L8 25.683v-4.349l-.384-.3c-2.022-1.58-3.44-3.468-4.286-4.806a2.27 2.27 0 0 1 0-2.456C5.097 10.978 9.21 6 16 6"/></symbol>
+<symbol id="i-red-question-mark" viewBox="0 0 32 32"><path fill="currentColor" d="M13.037 20.863c0 1.302 1.145 2.36 2.555 2.36s2.556-1.058 2.556-2.37V19.15c0-.111.073-.209.18-.242C21.676 17.85 24 14.919 24 11.562v-1.254c0-4.239-3.69-7.773-8.227-7.861c-2.28-.05-4.432.744-6.065 2.212c-1.622 1.469-2.523 3.447-2.523 5.552c0 1.311 1.155 2.369 2.566 2.369s2.555-1.058 2.555-2.36c0-.822.35-1.596.986-2.173a3.4 3.4 0 0 1 2.375-.872c1.78.04 3.223 1.45 3.223 3.143v1.244c0 1.468-1.124 2.731-2.683 2.996c-1.834.313-3.17 1.791-3.17 3.514zM15.5 30a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 32 32"><path fill="currentColor" stroke="currentColor" d="m9.335 11.257l-.846-.468l-2.204-1.22c-1.357-.75-1.158-2.725.24-3.199l.015-.004l.014-.004l.006-.002l.004-.001l.053-.014zm0 0l-.107-.961a7 7 0 0 1-.04-.726V7.472l-.068-.117a2.2 2.2 0 0 0-2.493-1.012l-.01.002zM10.688 3.5h-.5v6.07a5.47 5.47 0 0 0 5.47 5.47c3.033 0 5.48-2.45 5.48-5.47V3.5zm-.802 8.998l-.07-.137l-.133-.074L5.93 10.21c-1.881-1.04-1.68-3.855.371-4.539c.04-.013.092-.026.126-.035l.012-.003a2.92 2.92 0 0 1 2.034.177l.714.34V2.71c0-.114.096-.21.21-.21h12.53c.114 0 .21.096.21.21v3.433l.713-.336a2.92 2.92 0 0 1 2.025-.173l.012.003c.034.009.085.022.126.035c2.052.684 2.252 3.499.372 4.539l-3.74 2.068l-.134.075l-.07.137a6.48 6.48 0 0 1-4.233 3.363l-.381.093v1.563c0 .89.397 1.73 1.078 2.302l.002.002l1.92 1.6l.139.116h2.825c.55 0 .99.362 1.094.829v.002l1.614 7.088v.003l-.005.007c-.007.008-.024.021-.056.021H5.561c-.032 0-.05-.013-.056-.021l-.005-.007v-.003l1.613-7.088l.002-.01c.096-.459.53-.821 1.082-.821h3.152l.14-.116l1.917-1.598l.001-.001a3 3 0 0 0 1.08-2.305v-1.563l-.38-.094a6.48 6.48 0 0 1-4.22-3.355ZM22.21 7.333l-.071.118V9.57q0 .366-.04.72l-.106.96l.845-.467l2.193-1.214c1.357-.75 1.159-2.725-.24-3.199l-.014-.004l-.014-.004l-.006-.002l-.007-.002l-.021-.005l-.004-.001l-.024-.006l-.01-.003l-.135.481l.134-.481a2.2 2.2 0 0 0-2.48.99ZM18.383 23.46h-5.766c-.626 0-1.113.52-1.113 1.14v1.81c0 .6.467 1.14 1.113 1.14h5.766c.627 0 1.113-.52 1.113-1.14V24.6c0-.6-.467-1.14-1.113-1.14Z"/></symbol>
+<symbol id="i-fork-and-knife-with-plate" viewBox="0 0 32 32"><g fill="currentColor"><path d="M6.82 20.575v3.834A12.48 12.48 0 0 0 16.5 29c4.324 0 8.136-2.196 10.38-5.533v-5.374C26.112 23.136 21.757 27 16.5 27c-4.354 0-8.089-2.65-9.68-6.425m18.21-10.199V8.654a3.3 3.3 0 0 1 .184-1.116A12.46 12.46 0 0 0 16.5 4a12.45 12.45 0 0 0-7.976 2.875l.005.061l.001.027v2.7A10.48 10.48 0 0 1 16.5 6c3.514 0 6.624 1.726 8.53 4.376"/><path d="M24.5 16.5a8 8 0 1 1-16 0a8 8 0 0 1 16 0m-8 7a7 7 0 1 0 0-14a7 7 0 0 0 0 14M29.99 7.94c0-.9-.73-1.63-1.63-1.63c-1.3 0-2.34 1.05-2.33 2.34v5.55c0 1.253.726 2.375 1.85 2.883V25.7c0 .52.42.94.94.94h.23c.52 0 .94-.42.94-.94zM6.82 6.31a.68.68 0 0 0-.68.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v4.58c0 .902.437 1.707 1.109 2.209c.601.339.601 1.891.601 1.891v10.02c0 .52.42.94.94.94h.23c.52 0 .94-.42.94-.94V15.67s0-1.491.601-1.891A2.76 2.76 0 0 0 7.53 11.57V6.99a.72.72 0 0 0-.71-.68"/></g></symbol>
+<symbol id="i-candle" viewBox="0 0 32 32"><path fill="currentColor" d="m16.408 2.421l1.85 3.15a3.048 3.048 0 0 1-1.78 4.55V11.5H20.5a2 2 0 0 1 1.937 1.5h.063v6.75a1.75 1.75 0 0 1-1.5 1.732v6.106A2.41 2.41 0 0 1 18.588 30h-6.176A2.41 2.41 0 0 1 10 27.589v-8.673A1.5 1.5 0 0 1 9 17.5V13h.063A2 2 0 0 1 11 11.5h3.866v-1.38c-1.245-.347-2.188-1.477-2.24-2.818A3.04 3.04 0 0 1 13 5.717l.01-.017l.07-.12l1.856-3.159a.854.854 0 0 1 1.472 0M19 15h-.5v1a1.5 1.5 0 0 1-3 0v-1H12v12.588c0 .228.184.412.412.412h6.176a.41.41 0 0 0 .412-.412zm-1.664-7.627a1.663 1.663 0 1 0-3.326 0a1.663 1.663 0 0 0 3.326 0"/></symbol>
+<symbol id="i-minibus" viewBox="0 0 32 32"><g fill="currentColor"><path d="M11 14a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1z"/><path d="M6.6 11.2A3 3 0 0 1 9 10h19a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-1.337a3.5 3.5 0 0 1-6.326 0h-8.674a3.5 3.5 0 0 1-6.326 0H4a3 3 0 0 1-3-3v-4.667a5 5 0 0 1 1-3zM9 12a1 1 0 0 0-.8.4l-.45.6H8a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4l-.4.533q-.165.222-.287.467H29v-1H19a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h10a1 1 0 0 0-1-1zM3 25a1 1 0 0 0 1 1h1.035a3.5 3.5 0 0 1 6.93 0h8.07a3.501 3.501 0 0 1 6.93 0H28a1 1 0 0 0 1-1v-1a1 1 0 1 1 0-2v-1H3zm7 1.5a1.5 1.5 0 1 0-3 0a1.5 1.5 0 0 0 3 0m15 0a1.5 1.5 0 1 0-3 0a1.5 1.5 0 0 0 3 0"/></g></symbol>
+<symbol id="i-label" viewBox="0 0 32 32"><g fill="currentColor"><path fill-rule="evenodd" d="M21.787 5.708a2.42 2.42 0 0 0-2.58-.549l-.006.003l-5.02 1.93l-.008.003a4 4 0 0 0-1.36.883l-11.1 11.1a2.41 2.41 0 0 0 .003 3.427l7.997 7.997a2.41 2.41 0 0 0 3.427-.003l11.097-11.097c.39-.39.687-.85.886-1.368l.557-1.447q.21-.012.418-.042q.06-.008.12-.024a5.212 5.212 0 1 0-3.344-9.726zm2.608 2.608l2.112 2.112c.685.684.886 1.704.546 2.586l-.52 1.352a3.211 3.211 0 0 0-2.138-6.05m-.157 6.085l.123.042l.826-2.147a.43.43 0 0 0-.094-.454l-4.72-4.72a.43.43 0 0 0-.458-.092h-.002l-5.01 1.927a2 2 0 0 0-.676.435l-11.1 11.1a.413.413 0 0 0-.006.59l.006.006l8 8a.413.413 0 0 0 .59.006l.006-.006l11.1-11.1c.19-.19.333-.41.434-.672l.386-1.004a5 5 0 0 1-.672-.284a5.2 5.2 0 0 1-2.145-2.034a2.257 2.257 0 0 1-1.97-3.822a2.256 2.256 0 0 1 3.198 0c.716.716.853 1.787.41 2.639a3.22 3.22 0 0 0 1.774 1.59M20.2 10.534a1.26 1.26 0 0 0-.635.345a1.256 1.256 0 0 0 .828 2.145a5.25 5.25 0 0 1-.193-2.49" clip-rule="evenodd"/><path d="M21.787 5.708a2.42 2.42 0 0 0-2.58-.549l-.006.003l-5.02 1.93l-.008.003a4 4 0 0 0-1.36.883l-11.1 11.1a2.41 2.41 0 0 0 .003 3.427l7.997 7.997a2.41 2.41 0 0 0 3.427-.003l11.097-11.097c.39-.39.687-.85.886-1.368l.557-1.447q.21-.012.418-.042q.06-.008.12-.024a5.212 5.212 0 1 0-3.344-9.726zm2.608 2.608a3.21 3.21 0 0 1 2.138 6.05l.52-1.352a2.43 2.43 0 0 0-.546-2.586zm-.157 6.085a3.22 3.22 0 0 1-1.775-1.59a2.26 2.26 0 0 0-.41-2.64a2.256 2.256 0 0 0-3.197 0a2.256 2.256 0 0 0 1.97 3.823a5.2 5.2 0 0 0 2.817 2.318l-.386 1.004a1.9 1.9 0 0 1-.434.672l-11.1 11.1l-.006.006a.413.413 0 0 1-.59-.006l-8-8l-.006-.006a.413.413 0 0 1 .006-.59l11.1-11.1c.183-.183.413-.33.676-.435l5.01-1.926l.002-.001a.43.43 0 0 1 .458.092l4.72 4.72a.43.43 0 0 1 .094.454l-.826 2.147zM20.2 10.534a5.25 5.25 0 0 0 .193 2.49a1.256 1.256 0 0 1-.828-2.145a1.26 1.26 0 0 1 .635-.345"/></g></symbol>
+<symbol id="i-video-camera" viewBox="0 0 32 32"><g fill="currentColor"><path d="M11 19a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1z"/><path d="M9 17.5a1.5 1.5 0 0 1 1.5-1.5h9a1.5 1.5 0 0 1 1.5 1.5v.5h1a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-1v.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 9 22.5zm11 0a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v5a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5z"/><path d="M3 8a1 1 0 0 1 1 1h1.5A1.5 1.5 0 0 1 7 10.5V10h11a4 4 0 0 1 4 4h7a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-3v6a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V13.5A1.5 1.5 0 0 1 5.5 15H4a1 1 0 1 1-2 0V9a1 1 0 0 1 1-1m25 13v-6h-2v6zm-3-6H8v10h17zM13 27.5a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0-.5.5m5.5.5a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m2.33-15A3 3 0 0 0 18 11H8v2z"/></g></symbol>
+<symbol id="i-slot-machine" viewBox="0 0 32 32"><g fill="currentColor"><path d="M5.276 14.64c0-.358.292-.614.62-.614H8.5a.473.473 0 0 1 .42.693l-1.563 3a.473.473 0 1 1-.84-.438l1.202-2.307H6.224v.118a.474.474 0 0 1-.947 0zm7.62-.613a.613.613 0 0 0-.62.614v.451a.474.474 0 0 0 .947 0v-.119h1.496l-1.201 2.308a.473.473 0 1 0 .84.438l1.562-3a.473.473 0 0 0-.42-.692zm6.381.613c0-.358.29-.614.619-.614H22.5a.473.473 0 0 1 .42.693l-1.563 3a.473.473 0 1 1-.84-.438l1.203-2.307h-1.496v.118a.474.474 0 0 1-.948 0zM6 24.554c0-.302.257-.554.566-.554h14.868c.309 0 .566.252.566.554v.766C22 26.8 20.775 28 19.261 28H8.74C7.225 28 6 26.801 6 25.32z"/><path d="M1 7.332C1 5.392 2.712 4 4.584 4h18.842C25.303 4 27 5.396 27 7.332V13h2V7.915a1.5 1.5 0 1 1 1 0V13h.355c.362 0 .645.252.645.573v3.854c0 .311-.283.573-.645.573H27v10.462C26.984 29.815 25.917 31 24.5 31h-21C2.099 31 1 29.838 1 28.45zM4.584 6C3.614 6 3 6.69 3 7.332V10.5h22V7.332C25 6.684 24.391 6 23.426 6zM25 11.5h-2.75v.01c0 .684-.56 1.24-1.25 1.24s-1.25-.556-1.25-1.24v-.01h-4.5v.01c0 .684-.56 1.24-1.25 1.24s-1.25-.556-1.25-1.24v-.01h-4.5v.01c0 .684-.56 1.24-1.25 1.24s-1.25-.556-1.25-1.24v-.01H3v9h2.75v-.01c0-.684.56-1.24 1.25-1.24s1.25.556 1.25 1.24v.01h4.5v-.01c0-.684.56-1.24 1.25-1.24s1.25.556 1.25 1.24v.01h4.5v-.01c0-.684.56-1.24 1.25-1.24s1.25.556 1.25 1.24v.01H25zm-22 10v6.95c0 .336.254.55.5.55h21c.23 0 .494-.21.5-.557V21.5z"/></g></symbol>
+<symbol id="i-chequered-flag" viewBox="0 0 32 32"><g fill="currentColor"><path d="m21.06 13.355l1.7.786l.78-1.688l-1.699-.786l.781-1.688l1.7.786l.78-1.689l-1.7-.786l-.78 1.689l-1.7-.786l-.78 1.688l1.7.786zm0 0l-1.699-.786l-.78 1.688l1.699.786zM5.91 15.713l.782 1.688l-1.7.786l-.78-1.689zm1.562 3.376l.781 1.688l-1.7.786l-.78-1.688zm1.975-9.11l-1.7.786l-.78-1.689l1.7-.786zm0 0l.78 1.688l1.7-.786l-.78-1.688zm1.562 3.376l1.699-.786l.78 1.688l-1.699.786zm15.287 6.52l-.78 1.688l-1.7-.786l.78-1.688z"/><path d="M10.096 4.272a.5.5 0 0 1 .665.241l.122.26a1.4 1.4 0 0 1 1.565.77l3.587 7.593l3.588-7.593a1.4 1.4 0 0 1 1.572-.769l.123-.26a.5.5 0 1 1 .906.422l-.107.23l4.793 2.211a2 2 0 0 1 .991 2.624l-.503 1.14l2.128.952a2 2 0 0 1 1.009 2.642l-3.319 7.419a2 2 0 0 1-2.642 1.009l-3.416-1.528a1.4 1.4 0 0 1-.706-1.85l.701-1.568l-.64-.3l.005-.008l-3.57-1.679l-.357.763l4.705 10.07a.5.5 0 1 1-.906.424l-4.35-9.312l-4.351 9.312a.5.5 0 0 1-.906-.423l4.704-10.07l-.358-.767l-4.209 1.98l.707 1.578a1.4 1.4 0 0 1-.707 1.85l-3.416 1.528a2 2 0 0 1-2.642-1.01l-3.318-7.418a2 2 0 0 1 1.009-2.642l2.12-.949l-.504-1.143a2 2 0 0 1-.144-.481l-.013-.03l.008-.003a2 2 0 0 1 1.14-2.11l4.8-2.214l-.105-.227a.5.5 0 0 1 .241-.664m12.878 13.691l.642-1.377l-1.637-.757l-.631 1.365l1.122.528l-.002.005zm-2.694-2.92l1.7.786l.78-1.688l1.641.759l.785-1.686l-1.645-.761l.78-1.688l1.651.763l.785-1.686l-1.655-.766l.562-1.172l-1.722-.795l-.54 1.181l-1.699-.786l.535-1.18l-1.182-.546a.4.4 0 0 0-.53.192l-.383.813l1.56.721l-.78 1.689l-1.575-.728l-.794 1.681l1.588.735l-.78 1.688l-1.603-.74l-.795 1.68l1.616.748l-.62 1.344l1.693.797zM4.368 12.376l.762 1.648l.817-.378l-.761-1.635zm1.543 3.337l-.78-1.689l-1.7.786l-.749-1.618a1 1 0 0 0-.226 1.135l.347.774l.628-.29l.78 1.688l-.649.3l.76 1.698l.67-.31l.781 1.688l-.692.32l.694 1.55q.033.076.077.142l.702-.324l.347.751l-.014.003a1 1 0 0 0 .21-.067l1.522-.681l-.366-.792l.836-.387l-.785-1.686l-.832.385l-.78-1.688l.826-.383l-.785-1.686zm1.73-.8l1.668-.772l-.78-1.688l-1.674.774zm3.368-1.558l-1.7.786l.781 1.688l-1.664.77l.636 1.364l1.657-.774l-.629-1.36l1.7-.786l.626 1.355l1.707-.797l-.634-1.344l1.617-.748l-.795-1.681l-1.603.741l-.781-1.688l1.59-.735l-.795-1.682l-1.576.729l-.78-1.689l1.561-.722l-.384-.812a.4.4 0 0 0-.529-.192l-1.193.55l.545 1.176l-1.7.786l-.544-1.178l-1.7.785l.545 1.18l-1.683.778l.786 1.686l1.678-.777l.78 1.689l1.7-.786zM9.997 19.97l.379.812l.136-.06a.4.4 0 0 0 .202-.53l-.206-.459zm15.312-4.651l-.786 1.686l.855.395l.78-1.688zm1.768 2.867l-1.7-.786l-.78 1.688l-.86-.397l-.785 1.686l.864.4l-.365.787l1.531.685a1 1 0 0 0 .187.063l.346-.75l.723.332l.758-1.694l-.172-.082l-.528-.244zm.78-1.689l-.78 1.689l.574.265l.105.048l.76-1.7l-.008-.003l-.001.002l-.233-.108l-.019-.008zm.781-1.688l-1.699-.786l-.78 1.689l1.699.786zm0 0l.558.258l.079.036l.347-.777a1 1 0 0 0-.233-1.142l-.002.007l-.012.025l-.11.25l-.004-.003zm-1.699-.786l.634-1.371h-.001l.13-.28l-.844-.378l-.764 1.639zm-5.271 6.743l.377-.81l-.477-.22l-.203.457a.4.4 0 0 0 .201.528z"/></g></symbol>
+<symbol id="i-microphone" viewBox="0 0 32 32"><g fill="currentColor"><path d="M15.415 18.53a1.47 1.47 0 1 1-2.94 0a1.47 1.47 0 0 1 2.94 0"/><path d="M19.36 3.662a2.227 2.227 0 0 0-3.157-.09a2.227 2.227 0 0 0-.124 3.12a7.4 7.4 0 0 0-1 3.164l-.012-.013L1.8 25.394a3.381 3.381 0 0 0 2.579 5.568c.733 0 1.446-.24 2.029-.685l16.299-12.334l-.005-.005a7.4 7.4 0 0 0 3.21-.808l.14.148c.85.901 2.255.94 3.155.092c.906-.842.94-2.26.093-3.158l-.194-.205a7.47 7.47 0 0 0-9.72-10.317zm-4.218 9.175l.492.522a7.5 7.5 0 0 0 3.595 3.817l.494.524L5.199 28.689a1.377 1.377 0 0 1-1.874-2zm1.747-8.538c.5-.471 1.273-.45 1.743.049l9.94 10.55a1.227 1.227 0 0 1-.046 1.74l-.003.003c-.5.472-1.274.45-1.743-.049l-9.94-10.55c-.472-.5-.45-1.273.049-1.743"/></g></symbol>
+<symbol id="i-cricket-game" viewBox="0 0 32 32"><path fill="currentColor" d="m18.607 8.9l.498.148l3.51-6.075c.54-.93 1.74-1.25 2.67-.71s1.25 1.74.71 2.67l-3.509 6.073l.379.358l.674 2.481a3.6 3.6 0 0 1-.349 2.722l-7.57 13.106a2.65 2.65 0 0 1-2.3 1.334h-.002c-.466 0-.925-.125-1.327-.361l-4.657-2.7a2.65 2.65 0 0 1-.974-3.63l7.568-13.107a3.55 3.55 0 0 1 2.187-1.668zm-.035 2.071l-1.956.509a1.54 1.54 0 0 0-.952.726L8.09 25.322a.644.644 0 0 0 .243.893L13 28.92a.646.646 0 0 0 .887-.245l7.571-13.113a1.58 1.58 0 0 0 .151-1.2l-.527-1.939l-1.1-1.035zm6.368 14.072q.06-.263.06-.543a2.5 2.5 0 0 0-4.19-1.842zM22.5 27c.652 0 1.245-.25 1.69-.658l-4.13-2.385q-.06.263-.06.543a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+<symbol id="i-framed-picture" viewBox="0 0 32 32"><g fill="currentColor"><path d="M19 10.5a.88.88 0 0 0-.518-.799a.875.875 0 0 0-.799-1.384a.875.875 0 0 0-1.384-.8a.875.875 0 0 0-1.598 0a.875.875 0 0 0-1.384.8a.875.875 0 0 0-.8 1.384a.875.875 0 0 0 0 1.598a.875.875 0 0 0 .8 1.384a.875.875 0 0 0 1.384.8a.875.875 0 0 0 1.598 0a.875.875 0 0 0 1.384-.8a.875.875 0 0 0 .8-1.384A.88.88 0 0 0 19 10.5M15.5 13a2.5 2.5 0 1 1 0-5a2.5 2.5 0 0 1 0 5"/><path d="M27 27H5V5h22zM25.667 9.114a3 3 0 0 1 .333-.35V6H6v3.17c.563.2 1.048.562 1.4 1.03A1 1 0 0 1 9 11a2 2 0 0 1 0 4H6v2.382l1.521-.76c1.112-.65 3.02-.97 4.926-.017l4 2c.163.082.241.09.263.091c.012 0 .034.001.093-.028c.075-.037.187-.113.363-.268c.175-.156.37-.35.627-.607l2.889-2.889a3 3 0 0 1 2.58-4.893a2 2 0 0 1 2.405-.897M23 14l-4.5 4.5c-1 1-1.5 1.5-2.5 1l-4-2c-1.6-.8-3.167-.5-4 0l-2 1v7.407c2.541-2.072 6.083-3.407 10-3.407s7.459 1.335 10 3.407V12.092c-1.005.203-1.857.765-3 1.908"/><path d="M1 2a1 1 0 0 1 1-1h28a1 1 0 0 1 1 1v28a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm2 1v26h26V3z"/></g></symbol>
+<symbol id="i-admission-tickets" viewBox="0 0 32 32"><g fill="none"><g fill="currentColor" clip-path="url(#SVGkRCCwb7V)"><path d="M23 12c-.548 0-1 .448-1 .992v6.016a1.001 1.001 0 0 0 2 0v-6.016A.994.994 0 0 0 23 12m-4.995 4a2 2 0 1 1-4 0a2 2 0 0 1 4 0M8 12.992c0-.544.456-.992 1.01-.992a1 1 0 0 1 1.01.992v6.016c0 .544-.456.992-1.01.992S8 19.552 8 19.008z"/><path d="M6.05 12.2c0-1.344 1.136-2.403 2.5-2.403h14.91c1.364 0 2.5 1.059 2.5 2.403v7.631c0 1.345-1.136 2.403-2.5 2.403H8.55c-1.35 0-2.5-1.046-2.5-2.403zm17.41 9.034c.856 0 1.5-.654 1.5-1.403V12.2c0-.75-.644-1.403-1.5-1.403h-2.61v10.437zm-3.61 0V10.797h-7.69v10.437zm-8.69-10.437H8.55c-.856 0-1.5.654-1.5 1.403v7.631c0 .756.65 1.403 1.5 1.403h2.61z"/><path d="M26.24 5H5.75a2.574 2.574 0 0 0-2.539 2.188a1.24 1.24 0 0 1-1.067.992A2.47 2.47 0 0 0 0 10.626v1.551c0 .587.209 1.154.59 1.6a2.46 2.46 0 0 0-.59 1.6v1.254c0 .587.209 1.154.59 1.6a2.46 2.46 0 0 0-.59 1.6v1.561a2.476 2.476 0 0 0 2.174 2.449a1.22 1.22 0 0 1 1.04 1A2.57 2.57 0 0 0 5.75 27h20.51a2.574 2.574 0 0 0 2.54-2.168a1.22 1.22 0 0 1 1.046-.991A2.47 2.47 0 0 0 32 21.394v-1.561a2.46 2.46 0 0 0-.585-1.594a2.46 2.46 0 0 0 .595-1.607v-1.254a2.46 2.46 0 0 0-.59-1.6a2.46 2.46 0 0 0 .59-1.6v-1.542a2.48 2.48 0 0 0-2.174-2.45a1.24 1.24 0 0 1-1.06-1.022A2.575 2.575 0 0 0 26.24 5m0 2a.57.57 0 0 1 .56.474a3.25 3.25 0 0 0 2.79 2.7a.47.47 0 0 1 .42.465v1.541a.476.476 0 0 1-.48.474h-.22a1.13 1.13 0 0 0-1.14 1.146a1.16 1.16 0 0 0 1.18 1.1h.18a.48.48 0 0 1 .48.475v1.254a.476.476 0 0 1-.48.474h-.22a1.127 1.127 0 1 0 0 2.253h.21a.48.48 0 0 1 .48.474v1.561a.47.47 0 0 1-.42.464a3.23 3.23 0 0 0-2.76 2.678a.56.56 0 0 1-.56.464H5.75a.56.56 0 0 1-.56-.464a3.23 3.23 0 0 0-2.77-2.678a.47.47 0 0 1-.42-.461v-1.561a.477.477 0 0 1 .48-.474h.22a1.127 1.127 0 1 0 0-2.253h-.22a.477.477 0 0 1-.48-.474v-1.254a.48.48 0 0 1 .48-.475h.22a1.13 1.13 0 0 0 1.14-1.146a1.16 1.16 0 0 0-1.18-1.106h-.18a.477.477 0 0 1-.48-.474v-1.551a.47.47 0 0 1 .42-.465a3.25 3.25 0 0 0 2.77-2.687A.56.56 0 0 1 5.75 7z"/></g><defs><clipPath id="SVGkRCCwb7V"><path fill="#fff" d="M0 0h32v32H0z"/></clipPath></defs></g></symbol>
+<symbol id="i-film-projector" viewBox="0 0 32 32"><g fill="currentColor"><path d="M20 22a1 1 0 1 0 0-2a1 1 0 0 0 0 2m0 5a1 1 0 1 0 0-2a1 1 0 0 0 0 2M8.5 22a.5.5 0 0 0 0 1h5a.5.5 0 1 0 0-1zM8 24.5a.5.5 0 0 1 .5-.5h5a.5.5 0 1 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h5a.5.5 0 1 1 0 1h-5a.5.5 0 0 1-.5-.5"/><path d="M23.814 8.369a5.98 5.98 0 0 1 2.108 3.67a6 6 0 0 1-.128 2.518a6 6 0 0 1-1.14 2.23a6 6 0 0 1-.942.928c.184.39.288.825.288 1.285v2h1v-.882a1 1 0 0 1 .553-.894l3-1.5a1 1 0 0 1 1.447.894v9.905a1 1 0 0 1-1.372.928l-3-1.2a1 1 0 0 1-.628-.928V26h-1v2a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3v-8.6a5.54 5.54 0 0 1-1.954-1.672a5.48 5.48 0 0 1-1.02-3.771a5.5 5.5 0 0 1 .708-2.204a5.5 5.5 0 0 1 1.564-1.725a5.48 5.48 0 0 1 3.773-.999c.78.08 1.51.324 2.158.695a5.5 5.5 0 0 1 1.747 1.58a5.48 5.48 0 0 1 .996 3.75a5.5 5.5 0 0 1-.18.946h2.011l-.012-.02a6 6 0 0 1-.711-2.007a6 6 0 0 1 .123-2.522a6 6 0 0 1 1.16-2.259a5.98 5.98 0 0 1 3.695-2.117a6 6 0 0 1 2.469.122a6 6 0 0 1 2.287 1.172M18.157 16h1.8l-.136-.507a.545.545 0 0 0-.912-.245zm4.915.83a5 5 0 0 0 .33-.291l.13-.13c.3-.311.557-.66.765-1.036a.54.54 0 0 0-.403-.483l-1.825-.489a.545.545 0 0 0-.668.668l.27 1.006a3 3 0 0 1 1.4.755m-16.447-.497A.5.5 0 0 0 6 16.232l-1.5.866a.5.5 0 0 0-.242.523q.372.385.825.675a3 3 0 0 1 1.542-1.963M22 19a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1zm-3.401-8.07l-.49-1.824a.54.54 0 0 0-.484-.403c-.38.21-.725.467-1.03.76l-.125.125c-.3.312-.558.662-.767 1.04a.54.54 0 0 0 .403.482l1.825.489a.545.545 0 0 0 .668-.668m1.309-2.839a.54.54 0 0 0-.218.591l.489 1.825a.545.545 0 0 0 .912.245l1.336-1.336a.54.54 0 0 0 .108-.62a5 5 0 0 0-1.184-.515l-.17-.046a5 5 0 0 0-1.273-.144m-4.113 7.443a.54.54 0 0 0 .62-.107l1.337-1.336a.545.545 0 0 0-.245-.912l-1.825-.489a.54.54 0 0 0-.59.218a4.9 4.9 0 0 0 .703 2.626m8.41-5.068a.54.54 0 0 0-.62.107l-1.337 1.336a.545.545 0 0 0 .245.912l1.825.489c.24.064.467-.04.59-.218a4.9 4.9 0 0 0-.703-2.626m-3.434 1.763a1.09 1.09 0 1 0-1.542 1.542a1.09 1.09 0 0 0 1.542-1.542M6 12.768a.5.5 0 0 0 .75-.433v-1.732a.5.5 0 0 0-.333-.472a4.5 4.5 0 0 0-1.094.43l-.14.08a4.5 4.5 0 0 0-.925.738a.5.5 0 0 0 .242.523zm2.25-2.165v1.732a.5.5 0 0 0 .75.433l1.5-.866a.5.5 0 0 0 .242-.523a4.5 4.5 0 0 0-.926-.738l-.14-.08a4.5 4.5 0 0 0-1.093-.43a.5.5 0 0 0-.333.472m-4.5 5.196l1.5-.866a.5.5 0 0 0 0-.866l-1.5-.866a.5.5 0 0 0-.575.053a4.5 4.5 0 0 0 0 2.492c.152.13.378.167.575.053M12 14.5q-.002-.65-.175-1.246a.5.5 0 0 0-.575-.053l-1.5.866a.5.5 0 0 0 0 .866l1.5.866a.5.5 0 0 0 .575-.053A4.5 4.5 0 0 0 12 14.5m-4 .866a1 1 0 1 0-1-1.732a1 1 0 0 0 1 1.732"/></g></symbol>
+<symbol id="i-small-airplane" viewBox="0 0 32 32"><path fill="currentColor" d="m7.22 5.008l2.63-2.775c.483-.51.967-.001.967-.001l6.872 7.235l1.527-1.987a3.78 3.78 0 0 1 3.95-1.36l-.98-.981a.65.65 0 0 1 0-.909l.044-.045a.65.65 0 0 1 .909 0l1.469 1.47a1.215 1.215 0 0 1 1.452.202l.073.073c.404.404.473 1 .214 1.463l1.468 1.468a.65.65 0 0 1 0 .91l-.045.044a.65.65 0 0 1-.909 0l-.982-.982a3.77 3.77 0 0 1-1.36 3.949l-1.988 1.53l7.243 6.871s.509.484 0 .967L27 24.782s-.402.378-1 0l-1.714-.965l-.04-.02l-5.813-3.28l-.004.003l-2.29-1.289l-6.502 5.004l2.292 3.822a.51.51 0 0 1-.078.623l-1.17 1.167a.5.5 0 0 1-.722 0l-3.5-3.5l-.49.49a.54.54 0 0 1-.773 0l-.033-.033a.54.54 0 0 1 0-.773l.49-.49l-3.5-3.5a.5.5 0 0 1 0-.722l1.167-1.17a.51.51 0 0 1 .623-.078l3.827 2.295l5.004-6.507L7.22 6.008c-.33-.55 0-1 0-1m11.947 14.775l5.425 3.06l.204-.204a.56.56 0 0 0 0-.792l-3.45-3.45a.56.56 0 0 0-.792 0zM8.427 8.148l.002-.001l3.059 5.428h-.001zm3.794 4.692l1.389-1.39a.56.56 0 0 0 0-.792L10.155 7.21a.56.56 0 0 0-.792 0l-.201.203zm8.93-4.532l2.53 2.532c.212.212.54.212.752.01l.075-.074a1.7 1.7 0 0 0 0-2.394l-.89-.89a1.7 1.7 0 0 0-2.393 0l-.074.075a.53.53 0 0 0 0 .741"/></symbol>
+<symbol id="i-sunflower" viewBox="0 0 32 32"><g fill="currentColor"><path d="m12.276 11.704l-1.097 1.097l1.113 1.111l1.098-1.1zm1.822 1.816l-1.1 1.1l1.112 1.11l1.101-1.101zm1.836 4.035l-1.117-1.117l1.102-1.104l1.12 1.116zm-.014-3.633l-1.115-1.11l1.118-1.117l1.112 1.11zm1.12-4.758L15.93 8.05l-1.12 1.12l1.113 1.11zm1.819 1.818l-1.116 1.116l-1.112-1.11l1.116-1.117zm-.409 1.823l1.119 1.115l1.114-1.114l-1.117-1.117zm-4.348-2.928l1.113 1.11l-1.118 1.119l-1.113-1.11zm2.525 4.75l1.119 1.116l1.116-1.116l-1.119-1.115z"/><path d="M9.595 13.04a6.37 6.37 0 0 1 6.36-6.362a6.367 6.367 0 0 1 6.36 6.361a6.367 6.367 0 0 1-6.36 6.36a6.367 6.367 0 0 1-6.36-6.36m11.721 0c0-.395-.05-.776-.13-1.146l-.912-.916l.411-.41a5.3 5.3 0 0 0-.558-.857l-.561.562l-1.112-1.112l.536-.536a5.5 5.5 0 0 0-.91-.505l-.333.334l-.648-.648c-.37-.08-.75-.129-1.143-.129c-.422 0-.828.062-1.222.154l-.632.632l-.317-.316q-.479.214-.903.512l.512.513l-1.12 1.12l-.53-.53q-.314.404-.549.864l.375.372l-.82.82c-.093.393-.154.8-.154 1.221c0 .17.023.332.046.495l.021.161l.923.923l-.545.546q.21.482.505.91l.747-.748l1.112 1.112l-.773.773q.4.319.856.558l.624-.624l1.116 1.117l-.059.059l.064.009c.238.035.477.07.724.07c.226 0 .443-.032.66-.063l.087-.012l-.063-.063l1.106-1.106l.638.634q.459-.234.862-.551l-.793-.79l1.115-1.115l.772.772q.297-.427.51-.904l-.575-.575l.979-.979l.022-.176c.02-.142.04-.285.04-.433"/><path d="M27.195 11.118c.844-1.282 1.034-2.641.457-3.82c-.576-1.188-1.772-1.877-3.312-2.002c.01-1.533-.57-2.774-1.69-3.445c-1.026-.623-2.263-.624-3.511-.063C18.385.658 17.346.013 16.169 0h-.096c-1.258 0-2.371.72-3.165 1.962c-1.354-.684-2.71-.726-3.805-.038c-1.135.709-1.696 1.988-1.648 3.553c-1.563.134-2.77.846-3.35 2.073c-.552 1.196-.33 2.556.543 3.829c-1.196.961-1.797 2.194-1.616 3.49c.183 1.305 1.112 2.33 2.548 2.927c-.482 1.458-.316 2.823.54 3.814c.867 1 2.204 1.357 3.73 1.075c.39 1.48 1.27 2.532 2.529 2.898q.449.128.9.128c.605 0 1.206-.188 1.782-.514v3.681c-.754-1.844-2.559-3.157-4.67-3.157H8.324c-.161 0-.28.13-.28.28v.42c0 2.4 1.95 4.35 4.26 4.37l2.879.009a.24.24 0 0 0 .097-.02h1.783v-.007a.3.3 0 0 0 .12.027h2.07c2.7 0 4.9-2.15 5.041-4.81a.253.253 0 0 0-.25-.27l-2.88.009c-1.92.016-3.59 1.364-4.1 3.196V25.15c.877.487 1.81.63 2.715.356c1.273-.382 2.146-1.46 2.509-2.97c1.504.244 2.824-.129 3.663-1.126c.857-1.015.999-2.397.478-3.864c1.404-.622 2.303-1.658 2.46-2.955c.158-1.303-.47-2.53-1.693-3.472M23.27 16.19c1.32 1.48 1.85 3.1 1.15 3.93c-.69.82-2.359.58-4.04-.45c.3 1.961-.15 3.61-1.18 3.92s-2.299-.8-3.149-2.58c-.82 1.81-2.08 2.95-3.12 2.65c-1.03-.3-1.5-1.93-1.24-3.88c-1.67 1.07-3.35 1.34-4.06.52s-.21-2.43 1.07-3.93c-1.99-.02-3.54-.71-3.69-1.78s1.15-2.15 3.04-2.71c-1.66-1.09-2.58-2.52-2.13-3.49c.47-1 2.21-1.2 4.15-.58c-.83-1.85-.84-3.61.09-4.19c.89-.56 2.379.15 3.639 1.6c.34-1.89 1.25-3.249 2.311-3.22c.98.01 1.8 1.211 2.13 2.91c1.191-1.269 2.53-1.86 3.37-1.35c.92.551.95 2.241.19 4.061c1.89-.6 3.58-.42 4.05.55c.47.96-.42 2.4-2.05 3.51c1.91.53 3.23 1.6 3.1 2.67s-1.66 1.779-3.63 1.84"/></g></symbol>
+<symbol id="i-telescope" viewBox="0 0 32 32"><path fill="currentColor" d="m7.547 1.09l-.07-.015C5.314.6 3.082 1.815 2.29 3.927c-.79 2.113.095 4.495 2.04 5.558l.063.034l10.357 3.876V15h-.752c-.548 0-.998.45-.998 1c0 .496.367.912.842.988L5.146 28.805a.75.75 0 0 0 1.208.89l8.396-11.41V29.25a.75.75 0 0 0 1.5 0V17.945l8.646 11.75a.75.75 0 0 0 1.208-.89l-8.738-11.874c.37-.147.634-.51.634-.931c0-.55-.45-1-.998-1h-.752v-1.043l5.067 1.896l.35-.937l5.62 2.104a2 2 0 0 0 2.574-1.173l1.052-2.81a2 2 0 0 0-1.172-2.573L24.12 8.36l.35-.937zm14.35 7.506l-1.752 4.683L9.843 9.423l1.753-4.682zm4.218 5.85l-3.746-1.403l1.051-2.81l3.747 1.403zM7.849 3.338L6.097 8.02l-.864-.323c-1.024-.596-1.507-1.9-1.07-3.07c.438-1.169 1.659-1.835 2.822-1.613z"/></symbol>
+<symbol id="i-classical-building" viewBox="0 0 32 32"><path fill="currentColor" d="m28.773 10.17l-12.52-7.11a.54.54 0 0 0-.5 0l-12.52 7.11c-.22.13-.3.4-.17.62a.47.47 0 0 0 .497.21h.473v1.36c0 .35.28.63.63.63h.35v.19c0 .45.36.81.81.81H6v11.99h-.187c-.45 0-.81.36-.81.81v.18h-1.35c-.35 0-.63.28-.63.63v2.37h25.95V27.6c0-.35-.28-.63-.63-.63h-1.37v-.18c0-.45-.36-.81-.81-.81h-.19V13.99h.2c.45 0 .81-.36.81-.81v-.19h.38c.35 0 .63-.28.63-.63V11h.449a.5.5 0 0 0 .1.01c.16 0 .32-.08.4-.22c.13-.22.06-.5-.17-.62m-6.79 16.8h-.66v-.18c0-.45-.36-.81-.81-.81h-.2V13.99h.2c.45 0 .81-.36.81-.81v-.19h.67v.19c0 .45.36.81.81.81h.18v11.99h-.19c-.45 0-.81.36-.81.81zm-5.65 0h-.68v-.18c0-.45-.36-.81-.81-.81h-.19V13.99h.19c.45 0 .81-.36.81-.81v-.19h.68v.19c0 .45.36.81.81.81h.18v11.99h-.18c-.45 0-.81.36-.81.81zm-5.67 0h-.67v-.18c0-.45-.36-.81-.81-.81H9V13.99h.193c.45 0 .81-.36.81-.81v-.19h.66v.19c0 .45.36.81.81.81h.19v11.99h-.19c-.45 0-.81.36-.81.81zM6.106 10.99l9.897-5.577L25.9 10.99z"/></symbol>
+<symbol id="i-house-with-garden" viewBox="0 0 32 32"><g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"><path d="M29.5 17h-2v2h2z"/><path d="M29.51 22.982v-2.761a2.98 2.98 0 0 0 2.452-2.954a2.94 2.94 0 0 0-.9-2.1L20.602 4.86A3 3 0 0 0 18.496 4l-.005.005a3 3 0 0 0-2.1.853L15.124 6.1A2.4 2.4 0 0 0 13.11 5h-2.19a2.416 2.416 0 0 0-2.41 2.416v5.2L5.887 15.2a2.978 2.978 0 0 0 1.623 5.061V28h-1v-6.983a3.976 3.976 0 0 1-2.395-4.646a4 4 0 0 1 1.07-1.883l2.325-2.29V10c-1.814.033-3.277 1.542-3.277 3.395h-.081c-1.669 0-3.033 1.376-3.033 3.084v.632c0 .631.194 1.221.51 1.718A3.32 3.32 0 0 0 0 21.698C0 23.52 1.455 25 3.246 25H5v3c-1.1 0-2 .9-2 2h28a2 2 0 0 0-.69-1.51q.298-.458.469-.98a4.17 4.17 0 0 0-1.026-4.309l-.007-.006a4 4 0 0 0-.236-.213m-16-15.566v2.092l-3 2.959V7.416A.413.413 0 0 1 10.92 7h2.19a.4.4 0 0 1 .4.416M9.51 28V17.22l8.983-8.855l9.007 8.87V19h.01v3.055a4.2 4.2 0 0 0-1.51.029v-3.368a.72.72 0 0 0-.716-.716h-3.568a.72.72 0 0 0-.716.716v3.568a.72.72 0 0 0 .716.716h2.417a4.3 4.3 0 0 0-1.037 1.318a3.08 3.08 0 0 0-2.057 2.471q-.024.105-.026.214a2 2 0 0 0-.013.242v.01q.001.387.091.745H20c0-.549-.362-1-.803-1h-.199v-7.878c0-.621-.457-1.122-1.024-1.122h-3.95c-.567 0-1.024.501-1.024 1.122V27h-.197c-.44 0-.803.451-.803 1zm12.63 0c.159.409.446.753.81.99h5.37V29l.018-.01a3.1 3.1 0 0 0 1.172-1.104q.2-.325.32-.692a3.16 3.16 0 0 0-.78-3.281A3.14 3.14 0 0 0 26.83 23c-1.25 0-2.34.742-2.86 1.806a.85.85 0 0 1-.53.451c-.76.241-1.32.924-1.42 1.736q-.015.03 0 .06c-.02.06-.02.13-.02.201c0 .264.05.515.14.746m-4.64-4a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1"/></g></symbol>
+<symbol id="i-deciduous-tree" viewBox="0 0 32 32"><path fill="currentColor" d="M26.5 12.67c0 .91-.22 1.77-.6 2.53c1.26.94 2.1 2.43 2.1 4.12c0 2.84-2.32 5.16-5.16 5.16H19v6.54h-6v-6.54h-2.84C7.32 24.48 5 22.16 5 19.32c0-1.69.84-3.18 2.1-4.12a5.662 5.662 0 0 1 4.4-8.16V7c0-2.76 2.24-5 5-5s5 2.24 5 5v.04c2.81.33 5 2.72 5 5.63M15 24.48v4.54h2v-4.54z"/></symbol>
+<symbol id="i-tent" viewBox="0 0 32 32"><g fill="currentColor"><path d="M27.737 12.244c.868-.025 1.375.457.872 1.165c-.707.995-1.627 1.78-2.763 2.151l-.592-1.509A1.62 1.62 0 0 0 23.726 13h-4.284a5.2 5.2 0 0 1-.624-2.492c0-2.09 1.59-3.763 3.306-4.694c.763-.414 1.298.133 1.17.991c-.01.07-.03.168-.05.277c-.045.231-.1.51-.1.665c0 2.485 1.978 4.498 4.463 4.498q.066 0 .13-.002"/><path d="M8.296 14a1 1 0 0 0-.4.16l.003.008a.6.6 0 0 0-.211.282L2.07 28.766c-.252.58.208 1.234.875 1.234H9.08V17.177l4.521 11.502a2.085 2.085 0 0 0 1.957 1.32h13.489c.667 0 1.126-.667.889-1.277l-5.618-14.316a.62.62 0 0 0-.593-.406zm9.709 8.624a.95.95 0 0 1-.875-.58l-1.245-3.064c-.252-.61.207-1.263.874-1.263h2.98a.95.95 0 0 1 .874.58l1.245 3.064c.252.61-.207 1.263-.874 1.263z"/></g></symbol>
+<symbol id="i-bed" viewBox="0 0 32 32"><path fill="currentColor" d="M15 20H7v-3.5a.5.5 0 0 0 .5.5h7a.5.5 0 0 0 .5-.5v-.75c0-.946-.731-1.5-1.687-1.735l-.123-.033c-.448-.137-3.287-.985-4.44-.982A1.75 1.75 0 0 0 7 14.75V12a3 3 0 1 0-6 0v15a2 2 0 0 0 2 2h1v1.5a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5V29h18v1.5a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5V29h1a2 2 0 0 0 2-2v-7.504a3.5 3.5 0 0 0-3.5-3.5h-11a1.5 1.5 0 0 0-1.5 1.5zM4 11a1 1 0 0 1 1 1v10h10v.5a.5.5 0 0 0 .5.5H29v4H3V12a1 1 0 0 1 1-1"/></symbol>
+<symbol id="i-check-mark" viewBox="0 0 32 32"><path fill="currentColor" fill-rule="evenodd" d="M28.928 10.3a3.25 3.25 0 0 1-.137 4.595L13.94 28.89a3.25 3.25 0 0 1-4.557-.098l-6.264-6.435a3.25 3.25 0 0 1 4.658-4.534l4.033 4.143l12.525-11.802a3.25 3.25 0 0 1 4.594.136" clip-rule="evenodd"/></symbol>
+<symbol id="i-star" viewBox="0 0 32 32"><path fill="currentColor" d="m18.7 4.627l2.247 4.31a2.27 2.27 0 0 0 1.686 1.189l4.746.65c2.538.35 3.522 3.479 1.645 5.219l-3.25 2.999a2.23 2.23 0 0 0-.683 2.04l.793 4.398c.441 2.45-2.108 4.36-4.345 3.24l-4.536-2.25a2.28 2.28 0 0 0-2.006 0l-4.536 2.25c-2.238 1.11-4.786-.79-4.345-3.24l.793-4.399c.14-.75-.12-1.52-.682-2.04l-3.251-2.998c-1.877-1.73-.893-4.87 1.645-5.22l4.746-.65a2.23 2.23 0 0 0 1.686-1.189l2.248-4.309c1.144-2.17 4.264-2.17 5.398 0"/></symbol>
+<symbol id="i-family-tree" viewBox="0 0 512 512"><path fill="currentColor" d="M25.01 49v46H103V49zM153 49v46h78V49zm128 0v46h78V49zm128 0v46h78V49zM55.01 113v64H119v46h18v-46h64v-64h-18v46H73.01v-46zM311 113v64h64v46h18v-46h64v-64h-18v46H329v-46zM89.01 241v46H167v-46zM345 241v46h78v-46zm-226 64v48h128v46h18v-46h128v-48h-18v30H137v-30zm98 112v46h78v-46z"/></symbol>
+<symbol id="i-three-friends" viewBox="0 0 512 512"><path fill="currentColor" d="M389 40.84c18.5 0 35 18.79 35 44.03c0 25.33-16.5 44.03-35 44.03s-35-18.7-35-44.03c0-25.24 16.5-44.03 35-44.03m-132.9 0c18.4 0 35 18.79 35 44.03c0 25.33-16.6 44.03-35 44.03c-18.5 0-35.1-18.7-35.1-44.03c0-25.24 16.6-44.03 35.1-44.03m-133 0c18.5 0 35 18.79 35 44.03c0 25.33-16.5 44.03-35 44.03s-35.09-18.7-35.09-44.03c0-25.24 16.59-44.03 35.09-44.03m133 109.06c64 2 118 2 182.8 4.2c30.9 17.8 45.2 109 44.3 140.7l-17.6 17.7c-7.7-42.8-17.4-99.9-33.5-112.6v87.6l4.1 183.7H414l-16.7-184.7h-18l-16.7 184.7h-22.3l4.2-183.7l-8-88.5h-29.3l-7.2 88.2l4.2 183.7h-22.3l-16.8-184.7h-18l-16.8 184.7h-22.2l4.2-183.7L205 199h-29.3l-8 88.5l4.2 183.7h-22.3l-16.7-184.7h-18L98.01 471.2h-22.2l4.2-183.7v-87.6c-16.2 12.7-25.9 69.8-33.6 112.6l-17.6-17.7c-.9-31.7 13.5-122.9 44.3-140.7c64.99-2.2 118.99-2.2 182.99-4.2"/></symbol>
+<symbol id="i-rubber-boot" viewBox="0 0 512 512"><path fill="currentColor" d="M48.63 25.08c-.16 19.17-.24 38.35-.28 57.54a61147 61147 0 0 1 97.25 2.47c54.3 1.41 99.9 2.6 107.9 2.8c.8-22.02 1.1-43.32.6-62.82zm-.3 75.52v19.7c5.55.2 11.65.4 18.72.6c22.39.6 51.25 1.2 79.95 1.8c50.4 1.1 93.6 1.8 104.8 2c.3-6.3.7-12.6 1-18.8c-8.3-.3-53.5-1.4-107.7-2.8c-29.4-.8-59.16-1.6-81.85-2.1c-5.98-.2-9.96-.3-14.93-.4zm.1 37.7c.16 48.8.63 97.6 1.28 146.2c25.68-6.7 54.29-9.3 76.39 5.4c18.8 12.9 29.3 32.9 46.2 52.6c17 19.7 40 39.9 83.2 54.8c41.8 14.3 102.6 23.4 193.9 20.1c-1.1-3.6-2.5-7.1-4.3-10.1c-3.7-6.3-8.6-11-16.1-13.6c-34.5-11.9-79.8-17.1-117.2-23.8c-18.8-3.3-35.5-7-48.7-12.8c-6.6-2.9-12.4-6.3-17-11c-4.5-4.7-7.7-11-8.2-17.9c-1.4-21.3 3.9-71 8.7-130.7c1.4-17.7 2.8-36.2 4.1-54.8c-11.8-.2-54.3-1-104.1-2c-28.6-.6-57.52-1.3-79.98-1.9c-6.74-.2-12.79-.3-18.19-.5m39.35 158.3c-9.78-.1-21.99 1.9-37.81 6.5c.69 47.8 1.52 95.3 2.41 142.6l400.52 6.4c.3-4.5.4-10.2-.1-16.8c-94.3 3.5-158-5.6-203.1-21c-46.2-15.9-72.7-38.7-91-60s-29-40.1-42.8-49.5c-7.3-5-15.8-8.2-28.12-8.2M43.24 464.8l.79 22.1H468.8l-2.4-16.6l-341.2-5.4z"/></symbol>
+<symbol id="i-campfire" viewBox="0 0 512 512"><path fill="currentColor" d="M281.53 23.438c48.44 71.504-18.447 145.556-63.655 58.968c27.295 144.502-65.22 166.347-74.75 74.75c-73.554 65.057-59.358 147.17-20.438 210.75l45.844-26.344c-12.004-18.318-17.995-42.502-15.31-66.218c25.688 39.43 106.855 10.088 97.124-59.938c10.695 32.074 37.802 28.97 65.78-20.5C278.07 297.622 337.95 364.248 378.032 333.5c1.47 11.97-2.95 25.657-10.592 38.063l46.968 12.53c55.122-47.503 79.71-135.97-3.812-175.53c39.08 60.478-13.1 105.064-60.72 41.468c-38.546-72.133 82.366-113.394-68.343-226.593zM173.876 48.124c-64.128 32.333-14.642 60.51-14.03 92.344c44.122-38.935-3.722-53.508 14.03-92.345zm74.47 269.094L75 416.874c2.71 18.39 8.98 34.417 18.813 48.5l92-44.063l-78.688 59.875c3.39 3.38 7.033 6.62 10.938 9.75L192.78 448c-.023-.738-.06-1.475-.06-2.22c0-37.22 30.495-67.56 67.81-67.56a67.55 67.55 0 0 1 29.44 6.717c-2.323-13.414-7.28-27.104-14.72-39.28l-94.938 40.124l82.47-56.467c-4.34-4.55-9.166-8.64-14.438-12.094zm58.874 57.624c1.61 7.148 2.6 14.315 2.967 21.312l.22 3.938c11.13 12.042 17.937 28.09 17.937 45.687a66.8 66.8 0 0 1-3.813 22.25l91.345 24.376c4.642-6.327 8.588-12.768 11.844-19.375l-63.158-24.686l70.125 6.844c.866-2.948 1.61-5.923 2.22-8.938l-97.063-34.22L439 427.5c.156-5.772-.103-11.67-.813-17.72L307.22 374.845zm-46.69 22.062c-27.26 0-49.124 21.8-49.124 48.875c0 27.078 21.864 48.876 49.125 48.876c27.263 0 49.126-21.798 49.126-48.875c0-27.075-21.863-48.874-49.125-48.874zm-4.936 11.78c43.778.002 58.435 71.595 0 71.595c26.622-23.113 29.81-46.888 0-71.592zm.187 9.845c-21.616 17.916-19.304 35.177 0 51.94c-42.375 0-31.745-51.94 0-51.94"/></symbol>
+<symbol id="i-barbecue" viewBox="0 0 512 512"><path fill="currentColor" d="M241.9 20.47s-8.8 4.49-17.7 11.17c-4.4 3.33-8.9 7.22-12.6 11.86s-7 10.4-6.5 17.52c.5 8.44 6.3 14.78 12.1 18.4c5.9 3.63 12.2 5.75 18.1 7.83s11.3 4.13 14.4 6.1c3 1.97 3.3 2.49 3.4 4.1c0 0-.4 1.52-2.5 3.85c-2.1 2.2-5.6 4.9-9.2 7.2c-7.3 4.5-14.8 7.6-14.8 7.6l6.8 16.6s8.7-3.5 17.5-9.1c4.4-2.7 9-6 12.8-10.1c3.9-4.2 7.4-9.6 7.2-16.53c-.2-8.46-5.9-15.06-11.6-18.74c-5.8-3.68-12.1-5.8-18-7.88c-5.9-2.09-11.4-4.14-14.6-6.15s-3.7-2.78-3.8-4.38c0-.41.5-2.41 2.7-5.18s5.7-5.94 9.4-8.72c7.4-5.57 15.1-9.55 15.1-9.55zm-112 18s-8.8 4.49-17.7 11.17c-4.4 3.33-8.9 7.22-12.6 11.86s-7 10.4-6.5 17.52c.5 8.44 6.3 14.78 12.1 18.4c5.9 3.58 12.2 5.78 18.1 7.78c5.9 2.1 11.3 4.1 14.4 6.1c3 2 3.3 2.5 3.4 4.1v.1s-.4 1.5-2.5 3.8c-2.1 2.2-5.6 4.9-9.2 7.2c-7.3 4.5-14.8 7.6-14.8 7.6l6.8 16.6s8.7-3.5 17.5-9.1c4.4-2.7 9-6 12.8-10.1c3.9-4.2 7.4-9.6 7.2-16.5c-.2-8.5-5.9-15.06-11.6-18.74c-5.8-3.68-12.1-5.8-18-7.88c-5.9-2.09-11.4-4.14-14.6-6.15s-3.7-2.78-3.8-4.38c0-.41.5-2.41 2.7-5.18s5.7-5.94 9.4-8.72c7.4-5.57 15.1-9.55 15.1-9.55zm218 0s-8.8 4.49-17.7 11.17c-4.4 3.33-8.9 7.22-12.6 11.86s-7 10.4-6.5 17.52c.5 8.44 6.3 14.78 12.1 18.4c5.9 3.58 12.2 5.78 18.1 7.78c5.9 2.1 11.3 4.1 14.4 6.1c3 2 3.3 2.5 3.4 4.1v.1s-.4 1.5-2.5 3.8c-2.1 2.2-5.6 4.9-9.2 7.2c-7.3 4.5-14.8 7.6-14.8 7.6l6.8 16.6s8.7-3.5 17.5-9.1c4.4-2.7 9-6 12.8-10.1c3.9-4.2 7.4-9.6 7.2-16.5c-.2-8.5-5.9-15.06-11.6-18.74c-5.8-3.68-12.1-5.8-18-7.88c-5.9-2.09-11.4-4.14-14.6-6.15s-3.7-2.78-3.8-4.38c0-.41.5-2.41 2.7-5.18s5.7-5.94 9.4-8.72c7.4-5.57 15.1-9.55 15.1-9.55zM46 169.5v17.8h438v-17.8zm1.51 35.8C53.14 263.5 112.6 347.5 230 347.5s176.9-84 182.5-142.2zm74.79 133.6l-15.6 72.8c7.1.7 13.9 3 19.8 6.4l15-69.9q-10.05-4.2-19.2-9.3m215.4 0q-9.15 5.1-19.2 9.3l30.7 143.1c5-.2 13.4-.5 16-1.4c1.8-.6 2.6-1.2 3-1.7c.3-.5.7-1.3.8-3.2zM102 429.3c-17.3 0-31.05 13.8-31.05 31.1S84.7 491.5 102 491.5s31.1-13.8 31.1-31.1s-13.8-31.1-31.1-31.1m47.7 20.2c.8 3.5 1.2 7.2 1.2 10.9c0 2.3-.2 4.6-.5 6.9h175.4l-3.8-17.8z"/></symbol>
+<symbol id="i-jumping-rope" viewBox="0 0 512 512"><path fill="currentColor" d="M256 24c-67.8 0-111.5 43.46-132.4 97.8c-20 52-20.8 114.2-6.1 163.5l14.2-16.1c-10.1-43.5-8.1-97.2 8.7-141C159.5 78.54 195.7 42 256 42c60.2 0 96.5 36.54 115.6 86.2c16.8 43.8 18.8 97.5 8.7 141l14.2 16.1c14.7-49.3 13.9-111.5-6.1-163.5C367.5 67.46 323.8 24 256 24m0 92.8c-18.2 0-34.2 17.8-34.2 41.6s16 41.6 34.2 41.6s34.2-17.8 34.2-41.6s-16-41.6-34.2-41.6M231.3 211c-17.3 3.8-31.3 10.2-33.9 11.4l-74.6 84l8.3 16.6l85.9-68.7V417h30v-64h18v135h30V254.3l85.9 68.7l8.3-16.6l-74.6-84c-2.6-1.2-16.6-7.6-33.9-11.4c-7.3 4.4-15.7 7-24.7 7s-17.4-2.6-24.7-7"/></symbol>
+<symbol id="i-prisoner" viewBox="0 0 512 512"><path fill="currentColor" d="M16 18v476h32V18zm144 0v279.883A50.7 50.7 0 0 1 176.885 295c5.262 0 10.323.812 15.115 2.303V18zm160 0v279.594c5.053-1.674 10.41-2.594 16-2.594s10.947.92 16 2.594V18zm144 0v476h32V18zM256 62.074c-17.06 0-33 9.87-45.242 27.46c-.26.37-.504.764-.758 1.142v138.646c.254.378.5.772.758 1.143C223 248.053 238.94 257.925 256 257.925s33-9.872 45.242-27.46c.26-.37.504-.765.758-1.143V90.676c-.254-.378-.5-.772-.758-1.143C289 71.945 273.06 62.073 256 62.073zM256 265c-17.772 0-32.922 2.757-46 7.697v34.387c14.584 11.926 23.885 31.442 23.885 52.916s-9.3 40.99-23.885 52.916V494h92v-81.814c-14.076-11.984-23-31.147-23-52.186s8.924-40.202 23-52.186V272.65c-13.078-4.91-28.23-7.65-46-7.65m-79.115 48c-20.835 0-39 20.24-39 47s18.165 47 39 47c16.12 0 30.634-12.123 36.38-30H176v-18h39.863c-.084-4.926-.78-9.62-2-14H176v-18h28.63c-7.182-8.72-17.112-14-27.745-14M336 313c-10.633 0-20.563 5.28-27.746 14H336v18h-36.98c-1.217 4.38-1.914 9.074-2 14H336v18h-36.38c5.746 17.877 20.26 30 36.38 30c20.835 0 39-20.24 39-47s-18.165-47-39-47m-207.094 82.04c-6.388 34.67-7.555 70.32-7.775 98.96H142v-82.584c-5.156-4.57-9.582-10.12-13.094-16.377zm254.492 1.036c-3.618 6.187-8.152 11.644-13.398 16.11V494h20.875c-.2-28.3-1.29-63.54-7.477-97.924M160 422.116V494h32v-71.303A50.8 50.8 0 0 1 176.885 425A50.7 50.7 0 0 1 160 422.117zm160 .29V494h32v-71.594c-5.053 1.674-10.41 2.594-16 2.594s-10.947-.92-16-2.594"/></symbol>
+<symbol id="i-cave-entrance" viewBox="0 0 512 512"><path fill="currentColor" d="M346.951 24.582L299.193 72.34l-101.136-7.024l-40.97 80.737l68.688 25.35l37.153-19.936l8.511 15.861l-44.293 23.768l-79.7-29.416l-70.19 55.341l35.117 58.995l-.375.2l13.014 21.585l29.134 2.361l55.06-35.123l9.679 15.176l-60.16 38.377l-44.364-3.596l-18.23-30.234l-56.8 30.586l33.712 61.804l-33.713 40.735L18 444.177V494h170.62l-5.6-45.592a261 261 0 0 1-5.147-4.512c-4.186-3.761-5.89-5.444-8.027-7.484l-73.13 21.797l-21.339-20.484l12.467-12.985l13.777 13.225l73.068-21.78l3.784 3.667s4.24 4.09 9.216 8.636l37.797-37.248l8.133 79.54l6.3-93.444l10.364 28.387l6.281-45.112l3.14-3.091l-.29-.233l22.486-27.974l.465-.907l.188.096l11.453-14.248l14.03 11.277l-9.122 11.348l67.803 34.715l27.008-9.489l22.478 17.71l22.924-12.036l8.367 15.938l-33.262 17.46l-23.875-18.81l-24.964 8.772l-9.584-4.907l39.04 87.842L383.923 494H494v-28.512L462.713 478.2l-6.776-16.678L494 446.06V211.176l-23.438-26.463l-21.654-67.371l-33.547 32.666l-107.77-13.873l-28.019-29.096l12.967-12.486l23.629 24.539l92.867 11.953l31.442-30.615l-52.79-61.801zm27.53 177.74l34.177 41.428l28.863-6.56l-4.136-13.59l17.22-5.243l9.77 32.098l-58.543 13.307l-31.377-38.033l-33.086 19.853l-9.262-15.436z"/></symbol>
+<symbol id="i-cycling" viewBox="0 0 512 512"><path fill="currentColor" d="M326.7 60.61c-3.4 0-6.9.76-10.7 2.4c-7.4 3.25-15 9.88-20.3 19.2c-5.2 9.33-6.9 19.29-5.8 27.39c1.1 8 4.7 13.8 10.3 17c5.5 3.1 12.4 3.2 19.8-.1c7.5-3.2 15.1-9.9 20.3-19.2c5.3-9.31 7-19.28 5.9-27.33c-1.1-8.08-4.8-13.81-10.3-16.95c-2.8-1.56-5.9-2.38-9.2-2.4zM271.6 102c-31 17.2-67.1 32.6-117.2 43.6c-13.8 3-22.3 35-11.9 46.4h-14.9v18H157c4.3 5.6 8.6 11.2 12.6 17l-26.1 52.2c-9.8-3.7-20.4-5.8-31.5-5.8c-49.05 0-89 40-89 89s39.95 89 89 89c46 0 84-35.2 88.5-80h15.8c-1.7-6.1-1.5-12.3 0-18h-15.8c-2.8-27.7-18.4-51.8-40.8-66.1l21.6-43.2c6.1 9.5 11.8 19.2 16.9 29c-4.2 4.4-8.9 8.8-14.3 13.3c5.8 8.6 11.6 17 20.8 22.5c2.2-2 4.4-4.2 6.7-6.5c4.9 12.8 8.7 25.7 11.2 39c6.1-7.3 15.2-12 25.4-12c9.3 0 17.8 4 23.8 10.3l80-91.5c1.8 12.2 4.4 23.8 7.5 35.1c-28.6 14.8-48.3 44.8-48.3 79.1c0 49 40 89 89 89s89-40 89-89s-40-89-89-89c-8.2 0-16.2 1.1-23.8 3.3c-4-14.9-6.9-30.2-8.3-46.8c4.7-5.7 8.4-12.9 10.6-20.4l.1-.2c8.3 1.2 19 6.4 21.1 13.6l17.4-4.4c-10.4-26-38.7-31-62.1-26.1c-32.4-6.6-56.2-14.4-59.1-48c-1.5-.6-3.1-1.3-4.6-2.2c-11-6.2-17.5-17.7-19.2-30.2c-.5-3.3-.6-6.6-.5-10m-1.3 61.8c25.3 46.3 54.8 48.2 84.7 51.8c-2.4 3.2-5.3 6.4-8.3 9.8h-75.9c2.6-4.5 4.3-8 4.8-10c1.1-5.2-10.6-13.4-24.2-21.6c-11.7 5.4-26.4 9.9-42.4 11.7c8.9 5.7 17.1 12.3 24.6 19.9h-14.9c-3.1-6.5-6.4-13.1-9.7-19.9c-2.5-5.1-5-10.3-7.5-15.7c19.8-2.7 47-8.2 68.8-26m-11 79.6h72.9l-76.1 86.9c-3.1-22-9-41.2-16.7-60c7.3-9.2 14.1-18.6 19.9-26.9m-147.3 48c8.2 0 16.1 1.4 23.4 4l-37.96 76h84.96c-4.4 35-34.2 62-70.4 62c-39.32 0-71-31.7-71-71s31.68-71 71-71m288 0c39.3 0 71 31.7 71 71s-31.7 71-71 71s-71-31.7-71-71c0-26.4 14.3-49.4 35.6-61.6c7.3 21.6 16.6 42.7 27.2 65.4l16.4-7.6c-10.7-23-19.9-43.7-26.8-64.7c5.9-1.6 12.1-2.5 18.6-2.5m-248.4 12c16.6 11.2 28.2 29.2 30.8 50h-55.8zm96.4 44c-8.4 0-15 6.6-15 15s6.6 15 15 15s15-6.6 15-15s-6.6-15-15-15"/></symbol>
+<symbol id="i-caravan" viewBox="0 0 512 512"><path fill="currentColor" d="M60.5 129c-5 0-16.557 3.44-25.322 8.773S21.5 150.095 21.5 152.672V335h105.063c6.948-18.637 24.952-32 45.937-32s38.99 13.363 45.938 32H275.5V175h98v160h31.97c3.642-14.619 13.747-56.938 14.03-79.115c.399-31.276-15.2-98.237-15.615-100.012c-1.874-5.313-8.415-12.755-16.512-18.14c-8.178-5.44-17.92-8.733-22.873-8.733zm-9 46h170v82h-170zm41.963 18L69.5 227.36V239h13.828l32.08-46zm44.844 0l-32.08 46h43.888l32.08-46zm155.193 0v142h62v-62h-23v-18h23v-62zm143.104 77.113c-1.55 14.901-4.853 31.89-8.01 46.08l22.906-3.818v-34.813zM172.5 321c-17.227 0-31 13.773-31 31s13.773 31 31 31s31-13.773 31-31s-13.773-31-31-31m251.637 14c-1.498 6.021-3.126 12.008-4.735 18H492.5v-18z"/></symbol>
+<symbol id="i-family-house" viewBox="0 0 512 512"><path fill="currentColor" d="m55.379 25l-28.4 142H172.27L256 83.271L339.729 167H485.02l-28.4-142zM256 108.727L179.729 185H41v302h158v-87c0-18.25 7.166-33.077 18.021-42.727S242 343 256 343s28.123 4.624 38.979 14.273S313 381.75 313 400v87h158V185H332.271zm0 38.544l57 57V297H199v-92.729zm0 25.456l-39 39V279h78v-67.271zM71 199h98v98H71zm272 0h98v98h-98zM89 217v30h62v-30zm272 0v30h62v-30zM89 265v14h62v-14zm272 0v14h62v-14zM71 359h98v98H71zm272 0h98v98h-98zm-87 2c-10 0-19.877 3.376-27.021 9.727C221.834 377.077 217 386.25 217 400v87h78v-87c0-13.75-4.834-22.923-11.979-29.273S266 361 256 361M89 377v62h62v-62zm272 0v62h62v-62z"/></symbol>
+<symbol id="i-t-shirt" viewBox="0 0 512 512"><path fill="currentColor" d="m32 144l48 64l64-32l-16 304c64 16 192 16 256 0l-16-304l64 32l48-64l-112-96l-48-16c-16 64-112 64-128 0l-48 16z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 11h5.5v12h7V11H21z"/></symbol>
+</svg>
+<script type="module">
+const FIREBASE = {
+  apiKey: "AIzaSyB1NnJlvpL_dv7aPrAeFGtl5MM1oSa1YPk",
+  authDomain: "mybaliholiday-5170c.firebaseapp.com",
+  projectId: "mybaliholiday-5170c",
+  storageBucket: "mybaliholiday-5170c.firebasestorage.app",
+  messagingSenderId: "29285891302",
+  appId: "1:29285891302:web:9497074c278aed8c0ccf27"
+};
+const COLLECTION = "prueReunion";
+const LOLA = { kty:"EC", crv:"P-256", x:"x-aHkx6lL1CRbw6yz2iKxszRJ6YsgemqKbzmtatJ5KU", y:"fn2eyd-P6ym4la9q_k_tnOnHf1IcFUMdWwtLC4b6-zk" };
+const KEEP = "prueReunion";
+
+const GROUPS = [
+  { id:"site", name:"On your website", look:"idea",
+    lead:`Everything in one spot on everyone's phone. No app to download, just a link. <svg class="star" role="img" aria-label="A star"><use href="#i-star"/></svg> marks the ones that got the most use at Christmas.`,
+    foot:"What we've left off: the song list and the fishing comp hardly got touched at Christmas. If you'd like them anyway, tell us at the bottom of the page.",
+    items:[
+      { n:"Guess the baby", i:"baby", star:1, s:"Everyone sends in a baby photo and everyone has a guess." },
+      { n:"The plan, day by day", i:"spiral-calendar", star:1, s:"What's on, where and who's running it. When a storm hits, change it once and every phone has it." },
+      { n:"Photo wall", i:"camera", star:1, s:"Everyone's photos in one place, straight off their phones." },
+      { n:"Family chat", i:"speech-balloon", star:1, s:"One place to talk. Nobody has to be added to a group." },
+      { n:"Who's coming", i:"three-friends", s:"Every family, their days and where they're sleeping. They can fill in their own bit." },
+      { n:"Food roster", i:"fork-and-knife-with-plate", star:1, s:"Who's cooking, who's bringing the salad and who can't have nuts." },
+      { n:"Family tree", i:"family-tree", s:"Tap any two people and it tells you how they're related." },
+      { n:"Family quiz", i:"red-question-mark", s:"Questions about your own mob. Who drove the ute into the dam?" },
+      { n:"Awards", i:"trophy", s:"Vote for best dressed, worst joke and longest drive." },
+      { n:"Remembering wall", i:"candle", s:"Photos and a few words for the ones we miss." },
+      { n:"Lifts and spare seats", i:"minibus", s:"Who's got room in the car and who needs a ride." },
+      { n:"Name tags", i:"label", s:"Print them at home, with a colour for each branch of the family." },
+      { n:"Hello from afar", i:"video-camera", s:"Video messages from the ones who can't make it." },
+      { n:"Family pokies", i:"slot-machine", s:"Your family's faces on the reels. Just for fun, no real money." }
+    ] },
+  { id:"together", name:"All together", look:"idea",
+    lead:"Things to do with the whole mob. Pick a few and we'll put them on the plan.",
+    items:[
+      { n:"Zoo animal bingo", i:"elephant", s:"Cards for the kids. First to spot a rhino, a lion and a giraffe." },
+      { n:"Amazing Race", i:"chequered-flag", s:"Teams, clues and photo challenges around Dubbo." },
+      { n:"Family's Got Talent", i:"microphone", s:"Singing, magic, armpit music. The oldest and the youngest judge." },
+      { n:"Bush olympics", i:"rubber-boot", s:"Gumboot throw, sack race and tug of war." },
+      { n:"Family cricket", i:"cricket-game", s:"One hand, one bounce, and nobody's out first ball." },
+      { n:"The big family photo", i:"framed-picture", s:"Everyone in one shot, then each branch on its own." },
+      { n:"Old photo night", i:"film-projector", s:"Bring the albums and work out who's who." },
+      { n:"Campfire yarns", i:"campfire", s:"The old stories from the ones who were there. Check for fire bans in summer." },
+      { n:"Cook-off", i:"barbecue", s:"Family recipes head to head, then a recipe book to keep." },
+      { n:"Kids' club", i:"jumping-rope", s:"An hour with someone in charge, so the parents can finish a cuppa." },
+      { n:"Reunion T-shirts", i:"t-shirt", s:"Everyone puts in their size and one person orders." },
+      { n:"Raffle for next time", i:"admission-tickets", s:"Every family brings a prize. The money kicks off the next reunion." }
+    ] },
+  { id:"dubbo", name:"Around Dubbo", look:"place",
+    lead:"For the big day out, the quiet morning and the wet afternoon.",
+    items:[
+      { n:"Taronga Western Plains Zoo", i:"giraffe", img:"zoo-giraffes.jpg", alt:"Two giraffes at the zoo in Dubbo", s:"A 5.5 km loop you can drive, ride or walk. Open every day, with the loop open 9 am to 4 pm.", url:"https://www.taronga.org.au/dubbo-zoo" },
+      { n:"Old Dubbo Gaol", i:"prisoner", half:1, img:"old-dubbo-gaol.jpg", alt:"The red door of Old Dubbo Gaol", s:"Cells, gallows and escape stories. 9 am to 5 pm, closed Christmas Day. More than 10 of you? Ask about a group visit.", url:"https://www.olddubbogaol.com.au/" },
+      { n:"Wellington Caves", i:"cave-entrance", half:1, img:"wellington-caves.jpg", alt:"A tall limestone formation in Wellington Caves", s:"35 minutes away, and about 18 degrees underground all year. Guided tours every day.", url:"https://www.wellingtoncaves.com.au/" },
+      { n:"Tracker Riley Cycleway", i:"cycling", img:"macquarie-river.jpg", alt:"The Macquarie River winding through Dubbo", s:"A 13 km loop along the river for walkers and bikes, past the zoo. Named after Alec Riley, the first Aboriginal tracker to make sergeant.", url:"https://www.visitnsw.com/destinations/country-nsw/dubbo-area/dubbo/attractions/tracker-riley-cycleway" },
+      { n:"Royal Flying Doctor Service", i:"small-airplane", s:"Hands-on, with a real plane, right beside the working base.", url:"https://dubbo.experience.flyingdoctor.org.au/" },
+      { n:"Botanic Gardens and playground", i:"sunflower", s:"Free Japanese garden, a big adventure playground, BBQs and toilets. Easy family lunch.", url:"https://www.drbg.com.au/" },
+      { n:"Dubbo Observatory", i:"telescope", s:"Big telescopes with an astronomer. You can book a session just for your family.", url:"https://dubboobservatory.com/" },
+      { n:"Western Plains Cultural Centre", i:"classical-building", s:"Free and indoors, so keep it for a scorcher or a wet day.", url:"https://www.westernplainsculturalcentre.org/" },
+      { n:"Dundullimal Homestead", i:"house-with-garden", s:"An old homestead just past the zoo, with guided tours. Only open some days, so check first.", url:"https://www.nationaltrust.org.au/places/dundullimal-homestead/" },
+      { n:"Victoria Park", i:"deciduous-tree", s:"BBQs, picnic tables and toilets. You can ask the council to book the rotunda.", url:"https://www.dubbo.nsw.gov.au/community-groups/community-awards-and-tours/book-a-space" }
+    ] },
+  { id:"sleep", name:"Where to sleep", look:"place stay",
+    lead:"If you haven't booked, these ones take groups. We haven't checked prices or dates.",
+    items:[
+      { n:"Sleep at the zoo", i:"tent", s:"Billabong Camp is tents, with a BBQ dinner, breakfast and two days at the zoo. The Savannah Cabins sleep six.", url:"https://www.taronga.org.au/dubbo-zoo" },
+      { n:"Discovery Parks Dubbo", i:"family-house", s:"A group lodge, camp kitchen and pool.", url:"https://www.discoveryholidayparks.com.au/caravan-parks/new-south-wales/central/orana-dubbo/groups-functions" },
+      { n:"NRMA Dubbo Holiday Park", i:"caravan", s:"Cabins and sites, with a pool, camp kitchen and shared campfire.", url:"https://www.nrmaparksandresorts.com.au/dubbo/" },
+      { n:"Westview Dubbo Caravan Park", i:"bed", s:"Has a cabin that sleeps 10.", url:"https://gdayparks.com.au/parks/new-south-wales/central-nsw/westview-dubbo-caravan-park/the-more-the-merrier-two-bedroom-ensuite" }
+    ] }
+];
+
+const GETTING = `<div class="sign getting"><h3>Getting to Dubbo</h3>
+  <div>Sydney <span>about 5 hours' drive</span></div>
+  <div>Canberra <span>about 5 hours' drive</span></div>
+  <div>Train <span>every day from Sydney</span></div>
+  <div>Plane <span>direct from Sydney, Brisbane and Melbourne</span></div>
+</div>`;
+
+const WEEKEND = {
+  Friday:[["3 pm","Check in and find your cabin"],["5 pm","Name tags on, kids to the playground"],["6 pm","BBQ tea, everyone brings a plate"],["8 pm","Campfire and yarns"]],
+  Saturday:[["9 am","The zoo before it warms up, with animal bingo"],["1 pm","Lunch and a lie-down"],["3 pm","Bush olympics and cricket"],["5 pm","The big family photo"],["6 pm","Reunion dinner, then Family's Got Talent"]],
+  Sunday:[["8 am","Cook-up breakfast"],["10 am","Old Dubbo Gaol"],["12 pm","Picnic and playground at the Botanic Gardens"],["2 pm","Raffle, prizes and goodbyes"]]
+};
+
+const MONTHS = [["Jan",34,18,"School hols"],["Feb",32,18,""],["Mar",29,15,"Easter"],["Apr",25,10,"School hols"],["May",20,7,""],["Jun",16,4,"Long weekend"],
+  ["Jul",16,3,"School hols"],["Aug",18,3,""],["Sep",22,6,"Hols from 27th"],["Oct",25,10,"Long weekend"],["Nov",29,14,""],["Dec",32,16,"Hols from 21st"]];
+
+const OUR_PICK = `<p class="tip" style="margin:12px 0 0">Usual top and overnight low at Dubbo Airport, from the Bureau of Meteorology. Holidays are for NSW in 2027.</p>
+<details><summary>Exact dates for 2027</summary><ul class="dates">
+  <li>Long weekends: Easter 26 to 29 March, Anzac Day 24 to 26 April, King's Birthday 12 to 14 June, Labour Day 2 to 4 October</li>
+  <li>School holidays: 12 to 23 April, 5 to 16 July, 27 September to 8 October, then from 21 December</li>
+</ul></details>
+<div class="ourpick"><h3>Our pick: the October long weekend</h3>
+  <p>2 to 4 October 2027. Mid 20s by day, about 10 overnight, and it's in the school holidays. You'd have nine months to get organised.</p>
+  <button type="button" class="btn plain" id="pencil">Pencil it in</button></div>`;
+
+const FAMILIES = `<p class="tally" id="tally" role="status"></p>
+<p class="twice" id="twice" hidden></p>
+<div class="fams" id="fams"></div>
+<p style="margin-bottom:40px"><button type="button" class="btn wide" id="add">Add a family</button></p>`;
+
+const BRANCH = [["Red dirt","#B4502B"],["Gum leaf","#3C7357"],["Jacaranda","#6A4BAF"],["Big sky","#1B6CA8"],["Galah","#C23A6B"],["Billabong","#0D7280"],["Wattle","#946800"],["Charcoal","#3D4548"]];
+
+const guessing = s => ["Locked in","Best guess"].includes(s.dates);
+const choosing = s => ["Best guess","Not yet"].includes(s.dates);
+const STOPS = [
+  { id:"when", name:"When and where", lead:"Rough is fine. You can change any of it later.", ask:[
+    { k:"name", q:"What are you calling it?", eg:"The Smith family reunion" },
+    { k:"why", q:"What's the occasion?", many:["It's just time","Big birthday","Anniversary","Remembering someone","Christmas or Easter"] },
+    { k:"whofor", q:"Is it for anyone special?", eg:"Nan turning 80" },
+    { k:"dubbo", q:"Is it in Dubbo?", tip:"We've gone with a Dubbo look. If that's wrong, say so and we'll change the signs.", one:["In Dubbo","Near Dubbo","Somewhere else"] },
+    { k:"place", q:"Where exactly?", eg:"Caravan park, farm, back yard" },
+    { k:"booked", q:"Is it booked?", one:["Booked","Looking","Haven't started"] },
+    { k:"dates", q:"Have you got dates?", one:["Locked in","Best guess","Not yet"] },
+    { k:"start", q:"First day", date:1, show:guessing },
+    { k:"end", q:"Last day", date:1, show:guessing },
+    { k:"months", q:"Which months could work?", tip:"Tap as many as you like.", months:1, show:choosing, after:OUR_PICK },
+    { k:"got", q:"What has the place got?", tip:"Tick what you know.", many:["Kitchen","BBQs","Shade","Hall or big shed","Power for caravans","Toilets and showers","Pool","Fridge space","Playground","Phone signal","Wi-Fi"] },
+    { k:"planb", q:"What's Plan B for a scorcher or a storm?", tip:"Christmas Day taught us this one. The storm hit and the whole day had to be shuffled.", eg:"Big shed, club function room, off to the gaol", area:1 }
+  ] },
+  { id:"who", name:"Who's coming", lead:"Start with your own family, then add the rest. Put in the maybes and the ones who can't make it too, so nobody gets missed.", before:FAMILIES, ask:[
+    { k:"list", q:"Got a list already?", tip:"Paste it in here. Messy is fine, we'll sort it out.", area:1 },
+    { k:"lost", q:"Anyone you still need to track down?", eg:"Cousins you've lost touch with", area:1 }
+  ] },
+  { id:"food", name:"Food", lead:"Allergies go with each family under Who's coming. This is the big picture.", ask:[
+    { k:"meals", q:"Which meals will you have together?", many:["First night tea","The big reunion dinner","Breakfasts","Lunches","Morning tea","Farewell breakfast"] },
+    { k:"how", q:"How do you want to do it?", many:["Everyone brings a plate","BBQ","Spit roast","Each family cooks once","Caterer","Pub or club"] },
+    { k:"dishes", q:"What has to be on the table?", tip:"And who makes it best.", eg:"Nan's pavlova, Deb's potato bake", area:1 },
+    { k:"drinks", q:"What about drinks?", one:["BYO","Everyone chips in","No alcohol","Don't know yet"] }
+  ] },
+  { id:"stories", name:"Family stories", lead:"This is what makes it yours. It feeds the family tree, the quiz and the name tags.", ask:[
+    { k:"top", q:"Who's at the top of the tree?", tip:"The couple everyone comes back to.", eg:"Bill and Dot Smith" },
+    { k:"branches", q:"Who are their kids?", tip:"One on each line, oldest first. Each one gets a colour, so the name tags show who belongs to who.", area:1, after:`<div class="tags" id="tags" aria-hidden="true"></div>` },
+    { k:"photos", q:"Who's got the old photos?" },
+    { k:"yarns", q:"Who tells the best stories?" },
+    { k:"remember", q:"Who are we remembering?", tip:"Names, and anything you'd like said about them.", area:1 },
+    { k:"facts", q:"Got any good ones for the quiz?", eg:"Who drove into the dam? Who got bogged on their wedding day?", area:1 }
+  ] },
+  { id:"jobs", name:"Jobs and rules", lead:"Every job with a name on it is one less for you. Leave the gaps and we'll put them up for volunteers.", ask:[
+    { k:"boss", q:"The boss", half:1 },
+    { k:"mc", q:"MC", half:1 },
+    { k:"cook", q:"Food and BBQ", half:1 },
+    { k:"quizzer", q:"Quiz master", half:1 },
+    { k:"kids", q:"Kids' club", half:1 },
+    { k:"snaps", q:"Photos", half:1 },
+    { k:"music", q:"Music", half:1 },
+    { k:"firstaid", q:"First aid", half:1 },
+    { k:"costs", q:"How will you split the costs?", many:["Each family pays their own","Split it evenly","Everyone puts in a kitty","Raffle and fundraising","Don't know yet"] },
+    { k:"door", q:"Who can open the website?", one:["Anyone with the link","Family only, with a password"] },
+    { k:"leaveoff", q:"Anything to leave off it?", many:["Pokies","Photos of the kids","Map of who's where","Chat"] },
+    { k:"gentle", q:"Anything we should go gently around?", tip:"This one's just for Lola.", eg:"Someone who's not well, people who don't get on", area:1, hush:1 }
+  ] },
+  { id:"send", name:"Send it to Lola", lead:"Send what you've got. You can come back, add more and send it again as often as you like.", ask:[
+    { k:"look", q:"What do you think of the road signs?", one:["Love them","Tone it down a bit","Try something else"] },
+    { k:"more", q:"Anything else?", area:1 }
+  ], end:`<p id="blanks" style="margin-bottom:18px"></p>
+    <button type="button" class="btn wide" id="go">Send it to Lola</button>
+    <p class="err" id="oops" role="alert" style="margin-top:12px"></p>
+    <p class="quiet" style="margin-top:10px">Your answers get scrambled on this phone before they're sent. Lola can open them, and so can anyone you give your own link to. She'll use them, with some AI help, to build your site.</p>` }
+];
+
+const FAMILY = [
+  { k:"name", q:"Family name", eg:"The Smiths, or Barry and Deb" },
+  { k:"coming", q:"Are they coming?", one:["Coming","Maybe","Can't make it"] },
+  { k:"who", q:"Who's in it?", tip:"Use the name everyone calls them, and pop in ages for the kids. First names are plenty.", eg:"Barry, Deb, Tilly 12, Archie 9, Max 8 months", area:1, after:`<div class="folk" id="folk" role="status"></div>` }
+];
+const turningUp = f => f.coming !== "Can't make it";
+const FAMILY_MORE = [
+  { k:"fit", q:"How do they fit in?", eg:"Mum's brother and his lot" },
+  { k:"from", q:"Where are they coming from?", eg:"Tamworth" },
+  { k:"arrive", q:"Which day do they get there?", day:1, show:f => turningUp(f) && dated() },
+  { k:"leave", q:"Which day do they head home?", day:1, show:f => turningUp(f) && dated() },
+  { k:"bed", q:"Where will they sleep?", one:["Cabin","Caravan or camper","Tent","Motel","With family","They live here","Don't know yet"], show:turningUp },
+  { k:"travel", q:"How are they getting there?", one:["Driving","Flying","Train","Needs a lift"], show:turningUp },
+  { k:"food", q:"Any food needs or allergies?", eg:"Max can't have nuts", show:turningUp },
+  { k:"easier", q:"What would make it easier for them?", eg:"Nan uses a walker, Pop hasn't got a mobile", area:1 }
+];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const icon = i => `<svg aria-hidden="true"><use href="#i-${i}"/></svg>`;
+const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
+
+let S = { picks:[], families:[] };
+try{ S = { ...S, ...JSON.parse(localStorage.getItem(KEEP)) }; }catch(e){}
+let open = -1;
+
+const keep = () => { try{ localStorage.setItem(KEEP, JSON.stringify(S)); }catch(e){} };
+const save = () => { S.at = Date.now(); keep(); refresh(); };
+
+const DAY = 864e5;
+const iso = ms => new Date(ms).toISOString().slice(0, 10);
+const dayName = d => new Date(d).toLocaleDateString("en-AU", { weekday:"short", day:"numeric", month:"short", timeZone:"UTC" }).replace(",", "");
+const RANGE = new Intl.DateTimeFormat("en-AU", { day:"numeric", month:"short", year:"numeric", timeZone:"UTC" });
+const dated = () => guessing(S) && S.start && S.end >= S.start;
+
+const BABY = /^(mo|mth|wk|week|day)/i, KID = /\b(kid|child|bab|bub|teen|boy|girl|grandkid|toddler)/i;
+const band = age => age < 5 ? "Under 5" : age < 13 ? "5 to 12" : age < 18 ? "13 to 17" : "Grown-ups";
+/** @returns {{name:string, n:number, band:string, label:string}[]} */
+function folk(text = ""){
+  return text.split(/[,;\n&+]|\band\b/i).map(t => t.trim()).filter(Boolean).map(t => {
+    const lot = t.match(/^(\d{1,2})\s+(\D+)$/);
+    const aged = t.match(/^(\D+?)[\s(:–-]*(?:aged?\s+)?(\d{1,3})\s*([a-z]*)/i);
+    if(lot || !aged){
+      const name = lot ? lot[2] : t;
+      return { name, n:lot ? +lot[1] : 1, band:KID.test(name) ? "Kids, age not given" : "Grown-ups", label:t };
+    }
+    const baby = BABY.test(aged[3]);
+    return { name:aged[1], n:1, band:band(baby ? 0 : +aged[2]), label:`${aged[1]}, ${baby ? "baby" : aged[2]}` };
+  });
+}
+
+const heat = hi => hi < 23 ? `hsl(205 62% ${82 + (hi - 16) * 1.7}%)` : `hsl(${34 - (hi - 25) * 1.8} 92% ${91 - (hi - 25) * 1.5}%)`;
+function ask(f, at){
+  const id = `${at}-${f.k}`, set = `data-${at}="${f.k}"`, opts = f.one || f.many;
+  const tip = f.tip ? `<p class="tip">${f.tip}</p>` : "";
+  const box = (type, v, inner, cls) => `<label class="${cls}"><input type="${type}" name="${id}" ${set} value="${esc(v)}"><span>${inner}</span></label>`;
+  if(opts || f.months) return `<fieldset class="q" id="q-${id}"><legend>${f.q}</legend>${tip}${f.months
+    ? `<div class="months">${MONTHS.map(([m, hi, lo, note]) => box("checkbox", m, `<b>${m}</b>${hi}° / ${lo}°<br>${note}`, "month").replace("<span>", `<span style="--heat:${heat(hi)}">`)).join("")}</div>`
+    : `<div class="chips">${opts.map(o => box(f.one ? "radio" : "checkbox", o, o, "chip")).join("")}</div>`}${f.after || ""}</fieldset>`;
+  const eg = f.eg ? `placeholder="${esc(f.eg)}"` : "";
+  return `<div class="q" id="q-${id}"><label for="${id}">${f.q}</label>${tip}${
+    f.area ? `<textarea id="${id}" ${set} ${eg}></textarea>` :
+    f.day ? `<select id="${id}" ${set}>${dayChoices(S.families[open][f.k])}</select>` :
+    `<input ${f.date ? `type="date" max="2035-12-31"` : `type="text"`} id="${id}" ${set} ${eg} autocomplete="off">`}</div>${f.after || ""}`;
+}
+function dayChoices(mine){
+  if(!dated()) return "";
+  const from = Date.parse(S.start) - 3 * DAY, to = Math.min(Date.parse(S.end) + 3 * DAY, from + 30 * DAY), days = [];
+  for(let d = from; d <= to; d += DAY) days.push(iso(d));
+  if(mine && !days.includes(mine)) days.push(mine);
+  return `<option value="">Don't know yet</option>${days.map(d => `<option value="${d}">${dayName(d)}</option>`).join("")}`;
+}
+function fill(root, at, box){
+  root.querySelectorAll(`[data-${at}]`).forEach(el => {
+    const v = box[el.dataset[at]];
+    if(el.type === "radio" || el.type === "checkbox") el.checked = [].concat(v ?? []).includes(el.value);
+    else el.value = v ?? "";
+  });
+}
+const showing = (list, box) => list.filter(f => !f.show || f.show(box));
+
+let made = 0;
+const tile = (x, look) => {
+  const id = "p" + made++;
+  const face = look === "idea"
+    ? `<span class="diamond">${icon(x.i)}</span>${x.star ? `<svg class="star" aria-hidden="true"><use href="#i-star"/></svg>` : ""}<strong>${x.n}</strong>`
+    : `${x.img ? `<img src="${x.img}" alt="${x.alt}" loading="lazy">` : ""}<span class="tour${look === "place" ? "" : " stay"}">${icon(x.i)}${x.n}</span>`;
+  return `<div class="${look}${x.half ? " half" : ""}">
+    <input type="checkbox" id="${id}" name="picks" data-k="picks" value="${esc(x.n)}" aria-label="${esc(x.n)}">
+    <label for="${id}">${face}<span class="say">${x.s}</span></label>
+    <div class="foot"><label for="${id}" class="pick" aria-hidden="true"><b>Pick it</b><b>${icon("check-mark")}Yes please</b></label>${x.url ? `<a href="${x.url}" target="_blank" rel="noopener" aria-label="${esc(x.n)} website">Website</a>` : ""}</div>
+  </div>`;
+};
+$("groups").innerHTML = GROUPS.map(g => `<section class="group" id="g-${g.id}">
+  <h2 class="sign">${g.name}</h2><p class="lead">${g.lead}</p>${g.id === "dubbo" ? GETTING : ""}
+  <div class="${g.look === "idea" ? "ideas" : "places"}">${g.items.map(x => tile(x, g.look)).join("")}</div>
+  ${g.foot ? `<p class="quiet" style="margin-top:34px;max-width:40em">${g.foot}</p>` : ""}
+</section>`).join("");
+$("ways").innerHTML = [...GROUPS.map(g => [g.id, g.name, g.items.length]), ["weekend", "A weekend in Dubbo", ""]].map(([id, name, n], i) =>
+  `<button type="button" data-jump="${id}"><svg aria-hidden="true" style="transform:rotate(${i * 45}deg)"><use href="#i-arrow"/></svg>${name}<span>${n}</span></button>`).join("");
+$("days").innerHTML = Object.entries(WEEKEND).map(([d, list]) =>
+  `<div><h3>${d}</h3><dl>${list.map(([t, what]) => `<dt>${t}</dt><dd>${what}</dd>`).join("")}</dl></div>`).join("");
+
+const ROAD = [{ id:"ideas", name:"Ideas" }, ...STOPS];
+$("stops").innerHTML = STOPS.map((s, i) => {
+  const next = STOPS[i + 1], halves = s.ask.filter(f => f.half), rest = s.ask.filter(f => !f.half);
+  return `<section class="view" id="v-${s.id}" hidden>
+  <header class="board"><div class="wrap slim"><a href="#form">&larr; All stops</a><h1><span class="num">${i + 2}</span>${s.name}</h1></div></header>
+  <div class="wrap slim">
+    <p class="lead" style="margin-bottom:30px">${s.lead}</p>
+    ${s.before || ""}
+    ${halves.length ? `<div class="pair">${halves.map(f => ask(f, "k")).join("")}</div>` : ""}
+    ${rest.map(f => ask(f, "k")).join("")}
+    ${s.end || `<p class="row"><a class="btn" href="#${next.id}">Next: ${next.name}</a><a class="btn plain" href="#form">All stops</a></p>`}
+  </div>
+</section>`;
+}).join("");
+
+function families(){
+  $("fams").innerHTML = S.families.map((f, i) => {
+    if(i === open) return `<div class="edit" id="edit">
+      ${FAMILY.map(x => ask(x, "f")).join("")}
+      <details class="more"${FAMILY_MORE.some(x => f[x.k]) ? " open" : ""}><summary>More about them, if you know it</summary>
+        ${dated() ? "" : `<p class="tip" style="margin:0 0 24px">Once you've put dates in under When and where, we'll ask which days they're there.</p>`}
+        ${FAMILY_MORE.map(x => ask(x, "f")).join("")}</details>
+      <p class="row"><button type="button" class="btn" id="done">Done</button><button type="button" class="btn plain" data-drop="${i}">Take them off</button></p>
+    </div>`;
+    const bits = [f.from && "From " + f.from, ...(turningUp(f) ? [f.arrive && "Gets there " + dayName(f.arrive), f.bed, f.travel, f.food] : [])].filter(Boolean).join(". ");
+    return `<button type="button" class="fam" data-open="${i}">
+      <span class="top"><span class="rego">${esc(f.name || "No name yet")}</span><em>Change</em></span>
+      <span><strong>${f.coming || "Haven't said if they're coming"}.</strong> ${esc(folk(f.who).map(p => p.label.replace(", ", " ")).join(", "))}</span>
+      ${bits ? `<span class="quiet">${esc(bits)}</span>` : ""}
+    </button>`;
+  }).join("");
+  if(open > -1) fill($("edit"), "f", S.families[open]);
+  $("add").textContent = S.families.length ? "Add another family" : "Add a family";
+  refresh();
+}
+function shut(){
+  if(open < 0) return;
+  const f = S.families[open];
+  if(!f.name && !f.who){ S.families.splice(open, 1); keep(); }
+  open = -1;
+}
+
+const said = k => [].concat(S[k] ?? []).join("").trim() !== "";
+const going = () => S.families.filter(turningUp);
+const heads = list => list.flatMap(f => folk(f.who)).reduce((n, p) => n + p.n, 0);
+function progress(s){
+  if(s.id === "ideas") return S.picks.length ? `${S.picks.length} picked` : said("own") ? "Your own idea is in" : "";
+  if(s.id === "send") return S.sent ? "Sent " + new Date(S.sent).toLocaleDateString("en-AU", { weekday:"long", day:"numeric", month:"long" }) + (S.at > S.sent ? ". You've made changes since." : "") : "";
+  if(s.id === "who" && S.families.length) return `${plural(S.families.length, "family", "families")}, ${plural(heads(going()), "person", "people")}`;
+  const all = showing(s.ask, S), n = all.filter(f => said(f.k)).length;
+  return n ? `${n} of ${all.length} answered` : "";
+}
+
+function refresh(){
+  const name = (S.name || "").trim(), when = dated() ? RANGE.formatRange(new Date(S.start), new Date(S.end)) : "Next 3 days";
+  $("heroName").textContent = $("pvName").textContent = name || "Family reunion\nahead";
+  $("heroWhen").textContent = $("pvWhen").textContent = when;
+  STOPS.forEach(s => s.ask.forEach(f => { if(f.show) $("q-k-" + f.k).hidden = !f.show(S); }));
+
+  const n = S.picks.length;
+  $("count").textContent = n; $("count").hidden = !n;
+  $("apps").innerHTML = GROUPS.flatMap(g => g.items.filter(x => S.picks.includes(x.n)).map(x =>
+    g.look === "idea" ? `<span class="diamond">${icon(x.i)}</span>` : `<span class="square${g.look === "place" ? "" : " stay"}">${icon(x.i)}</span>`)).join("");
+  $("pvSay").textContent = n ? `${plural(n, "thing")} picked so far. Next we need to know who's coming.` : "Pick a few signs and watch them land on the phone.";
+
+  const states = ROAD.map(progress), at = states.indexOf("");
+  $("road").innerHTML = ROAD.map((s, i) => `<li>${i === at ? `<span class="van">${icon("caravan")}</span>` : ""}
+    <a class="sign" href="#${s.id}"${i === at ? ` aria-current="step"` : ""}><span class="num">${i + 1}</span><span>${s.name}<small>${states[i] || (s.id === "send" ? "Not sent yet" : "Nothing yet")}</small></span></a></li>`).join("");
+  $("saved").textContent = S.sent ? "Saved on this phone, and Lola has the version you last sent." : "It saves on this phone as you go. If you're stopping for more than a few days, send it first. Some phones clear saved pages after a week.";
+  const blanks = ROAD.filter((s, i) => !states[i] && s.id !== "send").map(s => s.name);
+  $("blanks").textContent = blanks.length ? `Still blank: ${blanks.join(", ")}. That's fine, you can fill those in later.` : "Every stop's got something in it. Good on you.";
+
+  const young = going().flatMap(f => folk(f.who)).filter(p => p.band !== "Grown-ups").reduce((t, p) => t + p.n, 0);
+  const sure = going().every(f => f.coming === "Coming");
+  $("tally").textContent = S.families.length ? `${plural(S.families.length, "family", "families")} on the list. ${plural(heads(going()), "person", "people")} ${sure ? "coming" : "if the maybes come"}${young ? `, ${young} under 18` : ""}.` : "Nobody on the list yet.";
+  const names = S.families.flatMap(f => folk(f.who)).filter(p => p.n === 1).map(p => p.name.toLowerCase());
+  const twice = [...new Set(names.filter((x, i) => names.indexOf(x) !== i))].map(x => x.replace(/^./, c => c.toUpperCase()));
+  $("twice").hidden = !twice.length;
+  $("twice").textContent = `Same name twice: ${twice.join(", ")}. What do people call each of them? "Big ${twice[0]}" or "${twice[0]} T" is fine.`;
+  if(open > -1){
+    const f = S.families[open];
+    $("folk").innerHTML = folk(f.who).map(p => `<span>${esc(p.label)}</span>`).join("");
+    FAMILY_MORE.forEach(x => { if(x.show) $("q-f-" + x.k).hidden = !x.show(f); });
+  }
+  $("tags").innerHTML = (S.branches || "").split("\n").map(b => b.trim()).filter(Boolean).map((b, i) => {
+    const [colour, c] = BRANCH[i % BRANCH.length];
+    return `<span class="tag" style="--c:${c}"><i>${colour}</i><b>${esc(b)}'s lot</b></span>`;
+  }).join("");
+}
+
+function hear({ target:el }){
+  const { k, f } = el.dataset, key = k || f;
+  if(!key) return;
+  (f ? S.families[open] : S)[key] = el.type === "checkbox" ? [...document.getElementsByName(el.name)].filter(i => i.checked).map(i => i.value) : el.value;
+  save();
+}
+document.addEventListener("input", hear);
+document.addEventListener("change", hear);
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if(!b) return;
+  if(b.id === "done"){ shut(); families(); $("add").focus(); }
+  if(b.dataset.jump) $("g-" + b.dataset.jump).scrollIntoView();
+  if(b.dataset.open){ const f = S.families[b.dataset.open]; shut(); open = S.families.indexOf(f); families(); $("edit").scrollIntoView({ block:"nearest" }); }
+  if(b.dataset.drop && confirm("Take this family off the list?")){ S.families.splice(b.dataset.drop, 1); open = -1; save(); families(); }
+});
+$("add").onclick = () => { shut(); open = S.families.push({}) - 1; families(); $("f-name").focus(); };
+$("pencil").onclick = () => {
+  Object.assign(S, { dates:"Best guess", start:"2027-10-02", end:"2027-10-04", months:[...new Set([...(S.months ?? []), "Oct"])] });
+  fill(document, "k", S); save();
+  $("pencil").textContent = "Done. It's pencilled in";
+};
+const writing = big => {
+  document.documentElement.classList.toggle("bigtext", big);
+  $("aa").textContent = big ? "Aa Smaller" : "Aa Bigger";
+};
+$("aa").onclick = () => {
+  const big = !document.documentElement.classList.contains("bigtext");
+  writing(big);
+  try{ localStorage.setItem("prueBigText", big ? "1" : ""); }catch(e){}
+};
+writing(false);
+try{ writing(!!localStorage.getItem("prueBigText")); }catch(e){}
+
+const b64 = buf => btoa(Array.from(new Uint8Array(buf), c => String.fromCharCode(c)).join("")).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64 = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+const EC = { name:"ECDH", namedCurve:"P-256" };
+const aes = key => crypto.subtle.importKey("raw", unb64(key), "AES-GCM", false, ["encrypt", "decrypt"]);
+async function newKey(){
+  const lola = await crypto.subtle.importKey("jwk", LOLA, EC, false, []);
+  const mine = await crypto.subtle.generateKey(EC, false, ["deriveBits"]);
+  return {
+    id: b64(crypto.getRandomValues(new Uint8Array(9))),
+    key: b64(await crypto.subtle.deriveBits({ name:"ECDH", public:lola }, mine.privateKey, 256)),
+    epk: b64(await crypto.subtle.exportKey("raw", mine.publicKey))
+  };
+}
+async function lock(key, what){
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  return b64(iv) + "." + b64(await crypto.subtle.encrypt({ name:"AES-GCM", iv }, await aes(key), new TextEncoder().encode(JSON.stringify(what))));
+}
+async function unlock(key, data){
+  const [iv, body] = data.split(".").map(unb64);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name:"AES-GCM", iv }, await aes(key), body)));
+}
+
+const withTimeout = (p, ms = 25000) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error("timed out")), ms))]);
+async function record(id){
+  const at = "https://www.gstatic.com/firebasejs/10.12.2/firebase-";
+  const [app, fs, auth] = await Promise.all([import(at + "app.js"), import(at + "firestore-lite.js"), import(at + "auth.js")]);
+  const here = app.initializeApp(FIREBASE);
+  await auth.signInAnonymously(auth.getAuth(here));
+  const ref = fs.doc(fs.getFirestore(here), COLLECTION, id);
+  return { get: () => fs.getDoc(ref), set: v => fs.setDoc(ref, v) };
+}
+
+/** @returns {{stop:string, asked:{q:string, a:string, hush:boolean}[]}[]} */
+const answers = () => [
+  { stop:"Ideas", asked:[
+    ...GROUPS.map(g => ({ q:g.name, a:g.items.map(x => x.n).filter(x => S.picks.includes(x)).join(", "), hush:false })),
+    { q:"What have we missed?", a:S.own || "", hush:false }] },
+  ...STOPS.map(s => ({ stop:s.name, asked:showing(s.ask, S).map(f => ({ q:f.q, a:f.date && S[f.k] ? RANGE.format(new Date(S[f.k])) : [].concat(S[f.k] ?? []).join(", "), hush:!!f.hush })) }))
+];
+
+$("go").onclick = async () => {
+  $("oops").textContent = "";
+  if(!S.picks.length && !S.families.length && ![{ k:"own" }, ...STOPS.flatMap(s => s.ask)].some(f => said(f.k))){ $("oops").textContent = "There's nothing to send yet. Pick an idea or add a family first."; return; }
+  $("go").disabled = true; $("go").textContent = "Sending...";
+  try{
+    if(!S.key) Object.assign(S, await newKey());
+    const { id, key, epk, ...form } = S, at = Date.now();
+    const data = await lock(key, { at, form, answers:answers(), families:S.families.map(f => ({ ...f, folk:folk(f.who) })) });
+    const r = await withTimeout(record(id)), there = (await withTimeout(r.get())).data();
+    if(there && there.at > (S.sent ?? 0) && !confirm("Someone's sent changes from another phone since you last did. Put yours over the top of theirs?")){
+      $("oops").innerHTML = `Not sent. <a href="#k=${id}.${key}">See their version first</a>`;
+    }else{
+      await withTimeout(r.set({ epk, data, at }));
+      S.at = S.sent = at; keep(); refresh();
+      location.hash = "sent";
+    }
+  }catch(err){
+    $("oops").textContent = "It didn't send. Your answers are still safe on this phone. Check your signal and try again.";
+  }
+  $("go").disabled = false; $("go").textContent = "Send it to Lola";
+};
+
+async function fetchSent(id, key){
+  const doc = (await withTimeout(record(id).then(r => r.get()))).data();
+  return { ...await unlock(key, doc.data), id, key, epk:doc.epk };
+}
+function take({ form, id, key, epk, at }){
+  S = { ...form, id, key, epk, at, sent:at };
+  open = -1; keep(); fill(document, "k", S); families();
+}
+async function carryOn(link){
+  $("notice").textContent = "Opening your answers..."; $("notice").hidden = false;
+  try{
+    const got = await fetchSent(...link.split(".")), same = S.id === got.id;
+    const newer = !same || got.at > S.sent, unsent = same ? S.at > S.sent : S.at;
+    if(newer && (!unsent || confirm("This phone already has answers on it. Swap them for the ones in the link?"))) take(got);
+    $("notice").hidden = true;
+    location.replace("#form");
+  }catch(err){
+    $("notice").textContent = "We couldn't open your answers. Check your signal, then tap your link again.";
+  }
+}
+
+const mine = () => `${location.origin}${location.pathname}#k=${S.id}.${S.key}`;
+$("copy").onclick = async () => {
+  $("mine").select();
+  try{ await navigator.clipboard.writeText(mine()); $("copy").textContent = "Copied"; }
+  catch(e){ $("copy").textContent = "Press and hold the link to copy"; }
+};
+$("share").hidden = $("tell").hidden = !navigator.share;
+$("share").onclick = () => navigator.share({ title:"My reunion form", url:mine() }).catch(() => {});
+$("tell").onclick = () => navigator.share({ text:"Hi Lola, I've sent the reunion form through." }).catch(() => {});
+
+function route(){
+  const h = location.hash.slice(1);
+  if(h.startsWith("k=")) carryOn(h.slice(2));
+  const v = h === "sent" && !S.sent ? "send" : $("v-" + h) ? h : "ideas";
+  document.querySelectorAll(".view").forEach(s => s.hidden = s.id !== "v-" + v);
+  const tab = v === "ideas" ? "#ideas" : ["send","sent"].includes(v) ? "#send" : "#form";
+  document.querySelectorAll(".nav a").forEach(a => a.hash === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if(v === "sent") $("mine").value = mine();
+  families();
+  scrollTo({ top:0, behavior:"instant" });
+}
+fill(document, "k", S);
+route();
+addEventListener("hashchange", route);
+if(S.key && S.at === S.sent && !location.hash.startsWith("#k="))
+  fetchSent(S.id, S.key).then(got => { if(got.at > S.sent && S.at === S.sent) take(got); }).catch(() => {});
+
+const ua = navigator.userAgent;
+if(/FBAN|FBAV|FB_IAB|FBIOS|Messenger|Instagram/.test(ua) && !location.hash.startsWith("#k=")){
+  const url = location.origin + location.pathname;
+  $("jump").href = /iPhone|iPad/.test(ua) ? "x-safari-" + url
+    : `intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(url)};end`;
+  $("inapp").hidden = false;
+}
+</script>
+</body>
+</html>
