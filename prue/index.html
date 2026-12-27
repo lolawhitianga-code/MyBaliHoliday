@@ -154,6 +154,14 @@ img+.tour{margin:-30px 10px 0}
 .days dd{margin:0;line-height:1.4;padding-top:1px}
 
 .sofar{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;justify-items:center;padding:64px 0 20px}
+.looks{display:grid;gap:38px;margin-bottom:46px}
+.look{display:grid;grid-template-columns:136px minmax(0,1fr);gap:0 18px;align-items:center}
+.look .phone{width:136px;border-radius:24px;padding:6px}
+.look img{display:block;width:100%;border-radius:18px}
+.look h3{font-size:25px;margin-bottom:5px}
+.look .say{margin:7px 0 14px}
+.look .btn{font-size:18px;padding:14px 20px 10px}
+
 .phone{width:270px;max-width:100%;border-radius:38px;background:var(--ink);padding:11px;box-shadow:0 18px 36px -14px rgba(29,34,36,.55)}
 .screen{min-height:300px;padding-bottom:22px;border-radius:28px;background:#fff;overflow:hidden;text-align:center}
 .screen .top{background:var(--green);color:#fff;padding:24px 14px 11px;font:900 19px/1.12 var(--sign);overflow-wrap:anywhere}
@@ -271,6 +279,10 @@ details>summary{cursor:pointer;font-weight:700;padding:8px 0}
   .place img,.place.half img{aspect-ratio:3/2}
   .half .tour svg{display:block}
   .half .tour{font-size:20px;margin-left:10px;margin-right:10px;padding:14px 16px 12px;justify-content:start}
+  .looks{grid-template-columns:repeat(3,1fr);gap:32px}
+  .look{grid-template-columns:none;align-content:start;gap:22px}
+  .look .phone{width:230px;border-radius:34px;padding:9px}
+  .look img{border-radius:26px}
   .sofar{grid-template-columns:auto 1fr;gap:56px;align-items:center;justify-items:start}
   .nav{left:50%;right:auto;width:520px;margin-left:-260px;border-radius:14px 14px 0 0}
 }
@@ -296,9 +308,27 @@ details>summary{cursor:pointer;font-weight:700;padding:8px 0}
   </header>
   <div class="wrap">
     <div class="hello">
-      <p class="lead">G'day Prue. You loved the Christmas app, so here's what one could do for your family reunion in Narromine. Tap the signs you like, then fill us in on who's coming, and we'll build it from there.</p>
+      <p class="lead">G'day Prue. You loved the Christmas app, so here's what one could do for your family reunion in Narromine. Have a play with the example websites, tap the signs you like, then fill us in on who's coming, and we'll build it from there.</p>
       <p>At Christmas 37 of you opened the app. You made more than 340 guesses at the baby photos and put up more than 70 photos of your own.</p>
     </div>
+
+    <section class="group" id="g-looks" style="padding:10px 0 32px">
+      <h2 class="sign">Your website, three ways</h2>
+      <p class="lead">Same reunion, same made-up family, three different looks. The first one's ready and there are two more on the way. Nothing you tap in them gets sent.</p>
+      <div class="looks">
+        <article class="look">
+          <a class="phone" href="airfield.html" tabindex="-1" aria-hidden="true"><img src="look-airfield.jpg" alt=""></a>
+          <div>
+            <h3>Flight 2821</h3>
+            <p>Old airline posters, because Narromine's a flying town. One long page with tabs along the top.</p>
+            <p class="say">Arrivals board, flight plan, name tags, spare seats, packing list and a glider game.</p>
+            <a class="btn" href="airfield.html" aria-label="Open Flight 2821">Open it</a>
+          </div>
+        </article>
+      </div>
+      <div class="slim" id="fave"></div>
+    </section>
+
     <nav class="sign ways" id="ways" aria-label="Jump to"></nav>
     <div id="groups"></div>
 
@@ -428,6 +458,11 @@ const FIREBASE = {
 const COLLECTION = "prueReunion";
 const LOLA = { kty:"EC", crv:"P-256", x:"x-aHkx6lL1CRbw6yz2iKxszRJ6YsgemqKbzmtatJ5KU", y:"fn2eyd-P6ym4la9q_k_tnOnHf1IcFUMdWwtLC4b6-zk" };
 const KEEP = "prueReunion";
+
+const LOOKS = [
+  { k:"fave", q:"Which one's closest to what you want?", one:["Flight 2821","The road signs on this page","A bit of both"] },
+  { k:"likes", q:"What do you like, and what would you change?", area:1 }
+];
 
 const GROUPS = [
   { id:"site", name:"On your website", look:"idea",
@@ -572,7 +607,6 @@ const STOPS = [
     { k:"gentle", q:"Anything we should go gently around?", tip:"This one's just for Lola.", eg:"Someone who's not well, people who don't get on", area:1, hush:1 }
   ] },
   { id:"send", name:"Send it to Lola", lead:"Send what you've got. You can come back, add more and send it again as often as you like.", ask:[
-    { k:"look", q:"What do you think of the road signs?", one:["Love them","Tone it down a bit","Try something else"] },
     { k:"more", q:"Anything else?", area:1 }
   ], end:`<p id="blanks" style="margin-bottom:18px"></p>
     <button type="button" class="btn wide" id="go">Send it to Lola</button>
@@ -673,6 +707,7 @@ const tile = (x, look) => {
     <div class="foot"><label for="${id}" class="pick" aria-hidden="true"><b>Pick it</b><b>${icon("check-mark")}Yes please</b></label>${x.url ? `<a href="${x.url}" target="_blank" rel="noopener" aria-label="${esc(x.n)} website">Website</a>` : ""}</div>
   </div>`;
 };
+$("fave").innerHTML = LOOKS.map(f => ask(f, "k")).join("");
 $("groups").innerHTML = GROUPS.map(g => `<section class="group" id="g-${g.id}">
   <h2 class="sign">${g.name}</h2><p class="lead">${g.lead}</p>${g.id === "narromine" ? GETTING : ""}
   <div class="${g.look === "idea" ? "ideas" : "places"}">${g.items.map(x => tile(x, g.look)).join("")}</div>
@@ -729,7 +764,7 @@ const said = k => [].concat(S[k] ?? []).join("").trim() !== "";
 const going = () => S.families.filter(turningUp);
 const heads = list => list.flatMap(f => folk(f.who)).reduce((n, p) => n + p.n, 0);
 function progress(s){
-  if(s.id === "ideas") return S.picks.length ? `${S.picks.length} picked` : said("own") ? "Your own idea is in" : "";
+  if(s.id === "ideas") return S.picks.length ? `${S.picks.length} picked` : said("own") ? "Your own idea is in" : said("fave") || said("likes") ? "You've had a look at the examples" : "";
   if(s.id === "send") return S.sent ? "Sent " + new Date(S.sent).toLocaleDateString("en-AU", { weekday:"long", day:"numeric", month:"long" }) + (S.at > S.sent ? ". You've made changes since." : "") : "";
   if(s.id === "who" && S.families.length) return `${plural(S.families.length, "family", "families")}, ${plural(heads(going()), "person", "people")}`;
   const all = showing(s.ask, S), n = all.filter(f => said(f.k)).length;
@@ -844,13 +879,14 @@ async function record(id){
 const answers = () => [
   { stop:"Ideas", asked:[
     ...GROUPS.map(g => ({ q:g.name, a:g.items.map(x => x.n).filter(x => S.picks.includes(x)).join(", "), hush:false })),
-    { q:"What have we missed?", a:S.own || "", hush:false }] },
+    { q:"What have we missed?", a:S.own || "", hush:false },
+    ...LOOKS.map(f => ({ q:f.q, a:S[f.k] || "", hush:false }))] },
   ...STOPS.map(s => ({ stop:s.name, asked:showing(s.ask, S).map(f => ({ q:f.q, a:f.date && S[f.k] ? RANGE.format(new Date(S[f.k])) : [].concat(S[f.k] ?? []).join(", "), hush:!!f.hush })) }))
 ];
 
 $("go").onclick = async () => {
   $("oops").textContent = "";
-  if(!S.picks.length && !S.families.length && ![{ k:"own" }, ...STOPS.flatMap(s => s.ask)].some(f => said(f.k))){ $("oops").textContent = "There's nothing to send yet. Pick an idea or add a family first."; return; }
+  if(!S.picks.length && !S.families.length && ![{ k:"own" }, ...LOOKS, ...STOPS.flatMap(s => s.ask)].some(f => said(f.k))){ $("oops").textContent = "There's nothing to send yet. Pick an idea or add a family first."; return; }
   $("go").disabled = true; $("go").textContent = "Sending...";
   try{
     if(!S.key) Object.assign(S, await newKey());
